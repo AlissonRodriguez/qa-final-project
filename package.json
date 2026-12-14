@@ -2,9 +2,15 @@
 {
   "name": "qa-final-project",
   "version": "1.0.0",
-  "description": "",
+  "description": "QA Automation Final Project",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test:newman:testyard": "newman run postman/collections/api-tests.postman_collection.json -e postman/environments/TestYard.postman_environment.json --folder \"TestYard API\"",
+    "test:newman:toolshop": "newman run postman/collections/api-tests.postman_collection.json -e postman/environments/Toolshop.postman_environment.json --folder \"Toolshop API\"",
+    "test:api": "playwright test tests/api",
+    "test:ui": "playwright test tests/ui",
+    "test": "playwright test"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",

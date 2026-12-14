@@ -1,0 +1,72 @@
+name: QA Automation CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  automation-tests:
+    timeout-minutes: 60
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps chromium
+
+      - name: Create reports folder
+        run: mkdir -p reports
+
+      - name: Run Newman - TestYard
+        if: ${{ !cancelled() }}
+        run: |
+          npx newman run \
+            postman/collections/api-tests.postman_collection.json \
+            -e postman/environments/TestYard.postman_environment.json \
+            --folder "TestYard API" \
+            --env-var "sandbox_id=${{ vars.TESTYARD_SANDBOX_ID }}" \
+            --reporters cli,junit \
+            --reporter-junit-export reports/newman-testyard.xml
+
+      - name: Run Newman - Toolshop
+        if: ${{ !cancelled() }}
+        run: |
+          npx newman run \
+            postman/collections/api-tests.postman_collection.json \
+            -e postman/environments/Toolshop.postman_environment.json \
+            --folder "Toolshop API" \
+            --reporters cli,junit \
+            --reporter-junit-export reports/newman-toolshop.xml
+
+      - name: Run Playwright API Tests
+        if: ${{ !cancelled() }}
+        run: npx playwright test tests/api
+
+      - name: Run Playwright UI Tests
+        if: ${{ !cancelled() }}
+        run: npx playwright test tests/ui
+
+      - name: Upload test reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-test-reports
+          path: |
+            reports/
+            playwright-report/
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 7
