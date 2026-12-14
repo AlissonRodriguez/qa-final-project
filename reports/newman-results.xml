@@ -1,0 +1,1436 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="QA Automation API Tests" tests="15" time="0.000">
+  <testsuite name="TestYard API / TY-01 - POST Echo" id="66fa8f70-ec71-422a-95b1-57e117da03f2" timestamp="2026-12-09T20:07:37.186Z" tests="5" failures="5" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="TY-01 - Status code is 200" time="0.000" classname="TestYardApiTy01PostEcho">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-01 - POST Echo.]]>
+        <![CDATA[Test description: TY-01 - Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:1).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-01.1 - Response is JSON" time="0.000" classname="TestYardApiTy01PostEcho">
+      <failure type="AssertionFailure" message="the given combination of arguments (undefined and string) is invalid for this assertion. You can use an array, a map, an object, a set, a string, or a weakset instead of a string">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-01 - POST Echo.]]>
+        <![CDATA[Test description: TY-01.1 - Response is JSON.]]>
+        <![CDATA[Error message: the given combination of arguments (undefined and string) is invalid for this assertion. You can use an array, a map, an object, a set, a string, or a weakset instead of a string.]]>
+        <![CDATA[Stacktrace: AssertionError: the given combination of arguments (undefined and string) is invalid for this assertion. You can use an array, a map, an object, a set, a string, or a weakset instead of a string
+   at Object.eval sandbox-script.js:2:1).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-01.2 - Response indicates success" time="0.000" classname="TestYardApiTy01PostEcho">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-01 - POST Echo.]]>
+        <![CDATA[Test description: TY-01.2 - Response indicates success.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:1).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-01.3 - Request method is POST" time="0.000" classname="TestYardApiTy01PostEcho">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-01 - POST Echo.]]>
+        <![CDATA[Test description: TY-01.3 - Request method is POST.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:4:1).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-01.4 - Response contains the expected body" time="0.000" classname="TestYardApiTy01PostEcho">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-01 - POST Echo.]]>
+        <![CDATA[Test description: TY-01.4 - Response contains the expected body.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:5:1).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-02 - PUT Echo" id="7f3fefe2-5fe9-47d6-b4a7-9e24092cf1cf" timestamp="2026-12-09T20:07:37.186Z" tests="6" failures="5" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="TY-02 - Status code is 200" time="0.000" classname="TestYardApiTy02PutEcho">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-02 - PUT Echo.]]>
+        <![CDATA[Test description: TY-02 - Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:2).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-02.1 - Response is JSON" time="0.000" classname="TestYardApiTy02PutEcho">
+      <failure type="AssertionFailure" message="the given combination of arguments (undefined and string) is invalid for this assertion. You can use an array, a map, an object, a set, a string, or a weakset instead of a string">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-02 - PUT Echo.]]>
+        <![CDATA[Test description: TY-02.1 - Response is JSON.]]>
+        <![CDATA[Error message: the given combination of arguments (undefined and string) is invalid for this assertion. You can use an array, a map, an object, a set, a string, or a weakset instead of a string.]]>
+        <![CDATA[Stacktrace: AssertionError: the given combination of arguments (undefined and string) is invalid for this assertion. You can use an array, a map, an object, a set, a string, or a weakset instead of a string
+   at Object.eval sandbox-script.js:2:2).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-02.2 - Response indicates success" time="0.000" classname="TestYardApiTy02PutEcho">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-02 - PUT Echo.]]>
+        <![CDATA[Test description: TY-02.2 - Response indicates success.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:2).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-02.3 - Request method is PUT" time="0.000" classname="TestYardApiTy02PutEcho">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-02 - PUT Echo.]]>
+        <![CDATA[Test description: TY-02.3 - Request method is PUT.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:4:2).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-02.4 - Response contains the expected body" time="0.000" classname="TestYardApiTy02PutEcho">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-02 - PUT Echo.]]>
+        <![CDATA[Test description: TY-02.4 - Response contains the expected body.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:5:2).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-02.5 - Request contains the correct sandbox ID" time="0.000" classname="TestYardApiTy02PutEcho"/>
+  </testsuite>
+  <testsuite name="TestYard API / TY-03 - DELETE Echo" id="aa51319f-0377-46a2-9ff3-c2e720623bd5" timestamp="2026-12-09T20:07:37.186Z" tests="9" failures="8" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="TY-03 - Status code is 200" time="0.000" classname="TestYardApiTy03DeleteEcho">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-03 - DELETE Echo.]]>
+        <![CDATA[Test description: TY-03 - Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:3).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-03.1 - Response is JSON" time="0.000" classname="TestYardApiTy03DeleteEcho">
+      <failure type="AssertionFailure" message="expected response body to be a valid json but got error &quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-03 - DELETE Echo.]]>
+        <![CDATA[Test description: TY-03.1 - Response is JSON.]]>
+        <![CDATA[Error message: expected response body to be a valid json but got error "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response body to be a valid json but got error "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:3).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-03.2 - Response indicates success" time="0.000" classname="TestYardApiTy03DeleteEcho">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-03 - DELETE Echo.]]>
+        <![CDATA[Test description: TY-03.2 - Response indicates success.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:3).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-03.3 - Request method is DELETE" time="0.000" classname="TestYardApiTy03DeleteEcho"/>
+    <testcase name="TY-03.4 - Response contains the expected body" time="0.000" classname="TestYardApiTy03DeleteEcho">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-03 - DELETE Echo.]]>
+        <![CDATA[Test description: TY-03.4 - Response contains the expected body.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:5:3).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-03.5 - Response contains the correct HTTP method" time="0.000" classname="TestYardApiTy03DeleteEcho">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-03 - DELETE Echo.]]>
+        <![CDATA[Test description: TY-03.5 - Response contains the correct HTTP method.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:6:3).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-03.6 - Response contains the correct sandbox ID" time="0.000" classname="TestYardApiTy03DeleteEcho">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-03 - DELETE Echo.]]>
+        <![CDATA[Test description: TY-03.6 - Response contains the correct sandbox ID.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:7:3).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-03.7 - Response contains an empty query object" time="0.000" classname="TestYardApiTy03DeleteEcho">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-03 - DELETE Echo.]]>
+        <![CDATA[Test description: TY-03.7 - Response contains an empty query object.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:8:3).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-03.8 - Response time is less than 30000 ms" time="0.000" classname="TestYardApiTy03DeleteEcho">
+      <failure type="AssertionFailure" message="expected undefined to be a number or a date">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-03 - DELETE Echo.]]>
+        <![CDATA[Test description: TY-03.8 - Response time is less than 30000 ms.]]>
+        <![CDATA[Error message: expected undefined to be a number or a date.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to be a number or a date
+   at Object.eval sandbox-script.js:9:3).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-04 - GET Files (404 - File Not Found)" id="5e0ac78f-d54c-48aa-bd93-bef309edad48" timestamp="2026-12-09T20:07:37.186Z" tests="8" failures="6" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="TY-04 - Status code is 404" time="0.000" classname="TestYardApiTy04GetFiles404FileNotFound">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-04 - GET Files (404 - File Not Found).]]>
+        <![CDATA[Test description: TY-04 - Status code is 404.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:4).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-04.1 - Response is JSON" time="0.000" classname="TestYardApiTy04GetFiles404FileNotFound">
+      <failure type="AssertionFailure" message="expected response body to be a valid json but got error &quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-04 - GET Files (404 - File Not Found).]]>
+        <![CDATA[Test description: TY-04.1 - Response is JSON.]]>
+        <![CDATA[Error message: expected response body to be a valid json but got error "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response body to be a valid json but got error "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:4).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-04.2 - Response indicates failure" time="0.000" classname="TestYardApiTy04GetFiles404FileNotFound">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-04 - GET Files (404 - File Not Found).]]>
+        <![CDATA[Test description: TY-04.2 - Response indicates failure.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:4).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-04.3 - Response contains the expected error message" time="0.000" classname="TestYardApiTy04GetFiles404FileNotFound">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-04 - GET Files (404 - File Not Found).]]>
+        <![CDATA[Test description: TY-04.3 - Response contains the expected error message.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:4:4).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-04.4 - Request method is GET" time="0.000" classname="TestYardApiTy04GetFiles404FileNotFound"/>
+    <testcase name="TY-04.5 - Request uses the correct endpoint" time="0.000" classname="TestYardApiTy04GetFiles404FileNotFound"/>
+    <testcase name="TY-04.6 - Response contains the correct sandbox ID" time="0.000" classname="TestYardApiTy04GetFiles404FileNotFound">
+      <failure type="AssertionFailure" message="expected undefined to deeply equal 'utp0ehhui'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-04 - GET Files (404 - File Not Found).]]>
+        <![CDATA[Test description: TY-04.6 - Response contains the correct sandbox ID.]]>
+        <![CDATA[Error message: expected undefined to deeply equal 'utp0ehhui'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to deeply equal 'utp0ehhui'
+   at Object.eval sandbox-script.js:7:4).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-04.7 - Response time is less than 30000 ms" time="0.000" classname="TestYardApiTy04GetFiles404FileNotFound">
+      <failure type="AssertionFailure" message="expected undefined to be a number or a date">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-04 - GET Files (404 - File Not Found).]]>
+        <![CDATA[Test description: TY-04.7 - Response time is less than 30000 ms.]]>
+        <![CDATA[Error message: expected undefined to be a number or a date.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to be a number or a date
+   at Object.eval sandbox-script.js:8:4).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-05 - GET Users (200 - List Users)" id="7236c616-573e-4c4b-a475-d7ea54a0a05f" timestamp="2026-12-09T20:07:37.186Z" tests="9" failures="9" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="TY-05 - Status code is 200" time="0.000" classname="TestYardApiTy05GetUsers200ListUsers">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-05 - GET Users (200 - List Users).]]>
+        <![CDATA[Test description: TY-05 - Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:5).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-05.1 - Response is JSON" time="0.000" classname="TestYardApiTy05GetUsers200ListUsers">
+      <failure type="AssertionFailure" message="expected response body to be a valid json but got error &quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-05 - GET Users (200 - List Users).]]>
+        <![CDATA[Test description: TY-05.1 - Response is JSON.]]>
+        <![CDATA[Error message: expected response body to be a valid json but got error "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response body to be a valid json but got error "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:5).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-05.2 - Response indicates success" time="0.000" classname="TestYardApiTy05GetUsers200ListUsers">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-05 - GET Users (200 - List Users).]]>
+        <![CDATA[Test description: TY-05.2 - Response indicates success.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:5).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-05.3 - Response contains pagination information" time="0.000" classname="TestYardApiTy05GetUsers200ListUsers">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-05 - GET Users (200 - List Users).]]>
+        <![CDATA[Test description: TY-05.3 - Response contains pagination information.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:4:5).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-05.4 - Response contains a list of users" time="0.000" classname="TestYardApiTy05GetUsers200ListUsers">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-05 - GET Users (200 - List Users).]]>
+        <![CDATA[Test description: TY-05.4 - Response contains a list of users.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:5:5).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-05.5 - Users contain the required fields" time="0.000" classname="TestYardApiTy05GetUsers200ListUsers">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-05 - GET Users (200 - List Users).]]>
+        <![CDATA[Test description: TY-05.5 - Users contain the required fields.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:6:5).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-05.6 - First user contains the expected information" time="0.000" classname="TestYardApiTy05GetUsers200ListUsers">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-05 - GET Users (200 - List Users).]]>
+        <![CDATA[Test description: TY-05.6 - First user contains the expected information.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:7:5).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-05.7 - Response contains the correct sandbox ID" time="0.000" classname="TestYardApiTy05GetUsers200ListUsers">
+      <failure type="AssertionFailure" message="expected undefined to deeply equal 'public'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-05 - GET Users (200 - List Users).]]>
+        <![CDATA[Test description: TY-05.7 - Response contains the correct sandbox ID.]]>
+        <![CDATA[Error message: expected undefined to deeply equal 'public'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to deeply equal 'public'
+   at Object.eval sandbox-script.js:8:5).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-05.8 - Response time is less than 30000 ms" time="0.000" classname="TestYardApiTy05GetUsers200ListUsers">
+      <failure type="AssertionFailure" message="expected undefined to be a number or a date">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-05 - GET Users (200 - List Users).]]>
+        <![CDATA[Test description: TY-05.8 - Response time is less than 30000 ms.]]>
+        <![CDATA[Error message: expected undefined to be a number or a date.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to be a number or a date
+   at Object.eval sandbox-script.js:9:5).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-06 - POST Users (201 - Create User)" id="322ba0f6-97f8-4290-a9ce-a7e788e5337b" timestamp="2026-12-09T20:07:37.186Z" tests="10" failures="10" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="TY-06 - Status code is 201" time="0.000" classname="TestYardApiTy06PostUsers201CreateUser">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-06 - POST Users (201 - Create User).]]>
+        <![CDATA[Test description: TY-06 - Status code is 201.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:6).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-06.1 - Response is JSON" time="0.000" classname="TestYardApiTy06PostUsers201CreateUser">
+      <failure type="AssertionFailure" message="expected response body to be a valid json but got error &quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-06 - POST Users (201 - Create User).]]>
+        <![CDATA[Test description: TY-06.1 - Response is JSON.]]>
+        <![CDATA[Error message: expected response body to be a valid json but got error "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response body to be a valid json but got error "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:6).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-06.2 - Response indicates success" time="0.000" classname="TestYardApiTy06PostUsers201CreateUser">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-06 - POST Users (201 - Create User).]]>
+        <![CDATA[Test description: TY-06.2 - Response indicates success.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:6).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-06.3 - Response contains the created user" time="0.000" classname="TestYardApiTy06PostUsers201CreateUser">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-06 - POST Users (201 - Create User).]]>
+        <![CDATA[Test description: TY-06.3 - Response contains the created user.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:4:6).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-06.4 - Created user contains the expected information" time="0.000" classname="TestYardApiTy06PostUsers201CreateUser">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-06 - POST Users (201 - Create User).]]>
+        <![CDATA[Test description: TY-06.4 - Created user contains the expected information.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:5:6).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-06.5 - Response data matches the request body" time="0.000" classname="TestYardApiTy06PostUsers201CreateUser">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-06 - POST Users (201 - Create User).]]>
+        <![CDATA[Test description: TY-06.5 - Response data matches the request body.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:6:6).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-06.6 - Created user has a valid ID" time="0.000" classname="TestYardApiTy06PostUsers201CreateUser">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-06 - POST Users (201 - Create User).]]>
+        <![CDATA[Test description: TY-06.6 - Created user has a valid ID.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:7:6).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-06.7 - Created user has a valid creation date" time="0.000" classname="TestYardApiTy06PostUsers201CreateUser">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-06 - POST Users (201 - Create User).]]>
+        <![CDATA[Test description: TY-06.7 - Created user has a valid creation date.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:8:6).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-06.8 - Response contains the correct sandbox ID" time="0.000" classname="TestYardApiTy06PostUsers201CreateUser">
+      <failure type="AssertionFailure" message="expected undefined to deeply equal 'utp0ehhui'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-06 - POST Users (201 - Create User).]]>
+        <![CDATA[Test description: TY-06.8 - Response contains the correct sandbox ID.]]>
+        <![CDATA[Error message: expected undefined to deeply equal 'utp0ehhui'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to deeply equal 'utp0ehhui'
+   at Object.eval sandbox-script.js:9:6).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-06.9 - Response time is less than 30000 ms" time="0.000" classname="TestYardApiTy06PostUsers201CreateUser">
+      <failure type="AssertionFailure" message="expected undefined to be a number or a date">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-06 - POST Users (201 - Create User).]]>
+        <![CDATA[Test description: TY-06.9 - Response time is less than 30000 ms.]]>
+        <![CDATA[Error message: expected undefined to be a number or a date.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to be a number or a date
+   at Object.eval sandbox-script.js:10:6).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-07 - PUT Users (200 - Update User)" id="3937c0c7-55db-487a-bdda-5c4453a2a79e" timestamp="2026-12-09T20:07:37.186Z" tests="10" failures="9" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="TY-07 - Status code is 200" time="0.000" classname="TestYardApiTy07PutUsers200UpdateUser">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-07 - PUT Users (200 - Update User).]]>
+        <![CDATA[Test description: TY-07 - Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:7).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-07.1 - Response is JSON" time="0.000" classname="TestYardApiTy07PutUsers200UpdateUser">
+      <failure type="AssertionFailure" message="expected response body to be a valid json but got error &quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-07 - PUT Users (200 - Update User).]]>
+        <![CDATA[Test description: TY-07.1 - Response is JSON.]]>
+        <![CDATA[Error message: expected response body to be a valid json but got error "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response body to be a valid json but got error "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:7).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-07.2 - Response indicates success" time="0.000" classname="TestYardApiTy07PutUsers200UpdateUser">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-07 - PUT Users (200 - Update User).]]>
+        <![CDATA[Test description: TY-07.2 - Response indicates success.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:7).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-07.3 - Response contains the updated user" time="0.000" classname="TestYardApiTy07PutUsers200UpdateUser">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-07 - PUT Users (200 - Update User).]]>
+        <![CDATA[Test description: TY-07.3 - Response contains the updated user.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:4:7).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-07.4 - Updated user contains the expected information" time="0.000" classname="TestYardApiTy07PutUsers200UpdateUser">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-07 - PUT Users (200 - Update User).]]>
+        <![CDATA[Test description: TY-07.4 - Updated user contains the expected information.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:5:7).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-07.5 - Response data matches the request body" time="0.000" classname="TestYardApiTy07PutUsers200UpdateUser">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-07 - PUT Users (200 - Update User).]]>
+        <![CDATA[Test description: TY-07.5 - Response data matches the request body.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:6:7).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-07.6 - User contains valid creation and update dates" time="0.000" classname="TestYardApiTy07PutUsers200UpdateUser">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-07 - PUT Users (200 - Update User).]]>
+        <![CDATA[Test description: TY-07.6 - User contains valid creation and update dates.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:7:7).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-07.7 - Request uses the correct HTTP method and endpoint" time="0.000" classname="TestYardApiTy07PutUsers200UpdateUser"/>
+    <testcase name="TY-07.8 - Response contains the correct sandbox ID" time="0.000" classname="TestYardApiTy07PutUsers200UpdateUser">
+      <failure type="AssertionFailure" message="expected undefined to deeply equal 'utp0ehhui'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-07 - PUT Users (200 - Update User).]]>
+        <![CDATA[Test description: TY-07.8 - Response contains the correct sandbox ID.]]>
+        <![CDATA[Error message: expected undefined to deeply equal 'utp0ehhui'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to deeply equal 'utp0ehhui'
+   at Object.eval sandbox-script.js:9:7).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-07.9 - Response time is less than 30000 ms" time="0.000" classname="TestYardApiTy07PutUsers200UpdateUser">
+      <failure type="AssertionFailure" message="expected undefined to be a number or a date">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-07 - PUT Users (200 - Update User).]]>
+        <![CDATA[Test description: TY-07.9 - Response time is less than 30000 ms.]]>
+        <![CDATA[Error message: expected undefined to be a number or a date.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to be a number or a date
+   at Object.eval sandbox-script.js:10:7).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="TestYard API / TY-08 - GET Products (200 - List Products)" id="35667f78-0c1e-4b71-a68c-62095b9a9cc6" timestamp="2026-12-09T20:07:37.186Z" tests="11" failures="11" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="TY-08 - Status code is 200" time="0.000" classname="TestYardApiTy08GetProducts200ListProducts">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-08 - GET Products (200 - List Products).]]>
+        <![CDATA[Test description: TY-08 - Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:8).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-08.1 - Response is JSON" time="0.000" classname="TestYardApiTy08GetProducts200ListProducts">
+      <failure type="AssertionFailure" message="expected response body to be a valid json but got error &quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-08 - GET Products (200 - List Products).]]>
+        <![CDATA[Test description: TY-08.1 - Response is JSON.]]>
+        <![CDATA[Error message: expected response body to be a valid json but got error "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response body to be a valid json but got error "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:8).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-08.2 - Response indicates success" time="0.000" classname="TestYardApiTy08GetProducts200ListProducts">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-08 - GET Products (200 - List Products).]]>
+        <![CDATA[Test description: TY-08.2 - Response indicates success.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:8).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-08.3 - Response contains pagination information" time="0.000" classname="TestYardApiTy08GetProducts200ListProducts">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-08 - GET Products (200 - List Products).]]>
+        <![CDATA[Test description: TY-08.3 - Response contains pagination information.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:4:8).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-08.4 - Response contains a list of products" time="0.000" classname="TestYardApiTy08GetProducts200ListProducts">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-08 - GET Products (200 - List Products).]]>
+        <![CDATA[Test description: TY-08.4 - Response contains a list of products.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:5:8).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-08.5 - Products contain the required fields" time="0.000" classname="TestYardApiTy08GetProducts200ListProducts">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-08 - GET Products (200 - List Products).]]>
+        <![CDATA[Test description: TY-08.5 - Products contain the required fields.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:6:8).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-08.6 - Products contain valid data types" time="0.000" classname="TestYardApiTy08GetProducts200ListProducts">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-08 - GET Products (200 - List Products).]]>
+        <![CDATA[Test description: TY-08.6 - Products contain valid data types.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:7:8).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-08.7 - Products contain valid prices, ratings and stock" time="0.000" classname="TestYardApiTy08GetProducts200ListProducts">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-08 - GET Products (200 - List Products).]]>
+        <![CDATA[Test description: TY-08.7 - Products contain valid prices, ratings and stock.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:8:8).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-08.8 - First product contains the expected information" time="0.000" classname="TestYardApiTy08GetProducts200ListProducts">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-08 - GET Products (200 - List Products).]]>
+        <![CDATA[Test description: TY-08.8 - First product contains the expected information.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:9:8).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-08.9 - Response contains the correct sandbox ID" time="0.000" classname="TestYardApiTy08GetProducts200ListProducts">
+      <failure type="AssertionFailure" message="expected undefined to deeply equal 'utp0ehhui'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-08 - GET Products (200 - List Products).]]>
+        <![CDATA[Test description: TY-08.9 - Response contains the correct sandbox ID.]]>
+        <![CDATA[Error message: expected undefined to deeply equal 'utp0ehhui'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to deeply equal 'utp0ehhui'
+   at Object.eval sandbox-script.js:10:8).]]>
+      </failure>
+    </testcase>
+    <testcase name="TY-08.10 - Response time is less than 30000 ms" time="0.000" classname="TestYardApiTy08GetProducts200ListProducts">
+      <failure type="AssertionFailure" message="expected undefined to be a number or a date">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: TestYard API / TY-08 - GET Products (200 - List Products).]]>
+        <![CDATA[Test description: TY-08.10 - Response time is less than 30000 ms.]]>
+        <![CDATA[Error message: expected undefined to be a number or a date.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to be a number or a date
+   at Object.eval sandbox-script.js:11:8).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-01 - POST Create Cart (201 - Created)" id="a8dac962-3275-44f3-98e8-498b1b6f0a0d" timestamp="2026-12-09T20:07:37.186Z" tests="6" failures="6" errors="2" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+testScriptError: "undefined" is not valid JSON
+---
+]]></system-err>
+    <testcase name="CART-01 - Status code is 201" time="0.000" classname="ToolshopApiTs01PostCreateCart201Created">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-01 - POST Create Cart (201 - Created).]]>
+        <![CDATA[Test description: CART-01 - Status code is 201.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:9).]]>
+      </failure>
+    </testcase>
+    <testcase name="CART-01.1 - Response is JSON" time="0.000" classname="ToolshopApiTs01PostCreateCart201Created">
+      <failure type="AssertionFailure" message="expected response body to be a valid json but got error &quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-01 - POST Create Cart (201 - Created).]]>
+        <![CDATA[Test description: CART-01.1 - Response is JSON.]]>
+        <![CDATA[Error message: expected response body to be a valid json but got error "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response body to be a valid json but got error "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:9).]]>
+      </failure>
+    </testcase>
+    <testcase name="CART-01.2 - Response contains cart ID" time="0.000" classname="ToolshopApiTs01PostCreateCart201Created">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-01 - POST Create Cart (201 - Created).]]>
+        <![CDATA[Test description: CART-01.2 - Response contains cart ID.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:9).]]>
+      </failure>
+    </testcase>
+    <testcase name="CART-01.3 - Cart ID is a valid string" time="0.000" classname="ToolshopApiTs01PostCreateCart201Created">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-01 - POST Create Cart (201 - Created).]]>
+        <![CDATA[Test description: CART-01.3 - Cart ID is a valid string.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:4:9).]]>
+      </failure>
+    </testcase>
+    <testcase name="CART-01.4 - Cart ID is saved successfully" time="0.000" classname="ToolshopApiTs01PostCreateCart201Created">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-01 - POST Create Cart (201 - Created).]]>
+        <![CDATA[Test description: CART-01.4 - Cart ID is saved successfully.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:5:9).]]>
+      </failure>
+    </testcase>
+    <testcase name="CART-01.5 - Response time is less than 30000 ms" time="0.000" classname="ToolshopApiTs01PostCreateCart201Created">
+      <failure type="AssertionFailure" message="expected undefined to be a number or a date">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-01 - POST Create Cart (201 - Created).]]>
+        <![CDATA[Test description: CART-01.5 - Response time is less than 30000 ms.]]>
+        <![CDATA[Error message: expected undefined to be a number or a date.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to be a number or a date
+   at Object.eval sandbox-script.js:6:9).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-02 – GET Cart (200 - Retrieve Specific Cart)" id="6868ae0f-525c-4857-98a3-032fa6f37ba0" timestamp="2026-12-09T20:07:37.186Z" tests="5" failures="5" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="TS-02 - Status code is 200" time="0.000" classname="ToolshopApiTs02GetCart200RetrieveSpecificCart">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-02 – GET Cart (200 - Retrieve Specific Cart).]]>
+        <![CDATA[Test description: TS-02 - Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:10).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-02.1 - Response is JSON" time="0.000" classname="ToolshopApiTs02GetCart200RetrieveSpecificCart">
+      <failure type="AssertionFailure" message="expected response body to be a valid json but got error &quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-02 – GET Cart (200 - Retrieve Specific Cart).]]>
+        <![CDATA[Test description: TS-02.1 - Response is JSON.]]>
+        <![CDATA[Error message: expected response body to be a valid json but got error "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response body to be a valid json but got error "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:10).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-02.2 - Response contains cart ID" time="0.000" classname="ToolshopApiTs02GetCart200RetrieveSpecificCart">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-02 – GET Cart (200 - Retrieve Specific Cart).]]>
+        <![CDATA[Test description: TS-02.2 - Response contains cart ID.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:10).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-02.3 - Cart ID matches the requested cart" time="0.000" classname="ToolshopApiTs02GetCart200RetrieveSpecificCart">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-02 – GET Cart (200 - Retrieve Specific Cart).]]>
+        <![CDATA[Test description: TS-02.3 - Cart ID matches the requested cart.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:4:10).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-02.4 - Response time is less than 30000 ms" time="0.000" classname="ToolshopApiTs02GetCart200RetrieveSpecificCart">
+      <failure type="AssertionFailure" message="expected undefined to be a number or a date">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-02 – GET Cart (200 - Retrieve Specific Cart).]]>
+        <![CDATA[Test description: TS-02.4 - Response time is less than 30000 ms.]]>
+        <![CDATA[Error message: expected undefined to be a number or a date.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to be a number or a date
+   at Object.eval sandbox-script.js:5:10).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-03 - DELETE Cart (204 - Delete Cart)" id="ccd9bb66-36a6-407f-aeb7-ec19b984751f" timestamp="2026-12-09T20:07:37.186Z" tests="5" failures="4" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="TS-03 - Status code is 204" time="0.000" classname="ToolshopApiTs03DeleteCart204DeleteCart">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-03 - DELETE Cart (204 - Delete Cart).]]>
+        <![CDATA[Test description: TS-03 - Status code is 204.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:11).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-03.1 - Response body is empty" time="0.000" classname="ToolshopApiTs03DeleteCart204DeleteCart">
+      <failure type="AssertionFailure" message=".empty was passed non-string primitive undefined">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-03 - DELETE Cart (204 - Delete Cart).]]>
+        <![CDATA[Test description: TS-03.1 - Response body is empty.]]>
+        <![CDATA[Error message: .empty was passed non-string primitive undefined.]]>
+        <![CDATA[Stacktrace: AssertionError: .empty was passed non-string primitive undefined
+   at Object.eval sandbox-script.js:2:11).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-03.2 - Request method is DELETE" time="0.000" classname="ToolshopApiTs03DeleteCart204DeleteCart"/>
+    <testcase name="TS-03.3 - Request URL contains the expected Cart ID" time="0.000" classname="ToolshopApiTs03DeleteCart204DeleteCart">
+      <failure type="AssertionFailure" message="expected 'http://{{base_url}}/carts/%7B%7BcartI…' to include '/carts/undefined'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-03 - DELETE Cart (204 - Delete Cart).]]>
+        <![CDATA[Test description: TS-03.3 - Request URL contains the expected Cart ID.]]>
+        <![CDATA[Error message: expected 'http://{{base_url}}/carts/%7B%7BcartI…' to include '/carts/undefined'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected 'http://{{base_url}}/carts/%7B%7BcartI…' to include '/carts/undefined'
+   at Object.eval sandbox-script.js:4:11).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-03.4 - Response time is less than 30000 ms" time="0.000" classname="ToolshopApiTs03DeleteCart204DeleteCart">
+      <failure type="AssertionFailure" message="expected undefined to be a number or a date">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-03 - DELETE Cart (204 - Delete Cart).]]>
+        <![CDATA[Test description: TS-03.4 - Response time is less than 30000 ms.]]>
+        <![CDATA[Error message: expected undefined to be a number or a date.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to be a number or a date
+   at Object.eval sandbox-script.js:5:11).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-04 – POST Contact (200 - Send New Contact Message)" id="52e5bd4e-09fe-4d7f-9964-f2f217dc2710" timestamp="2026-12-09T20:07:37.186Z" tests="8" failures="4" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="TS-04 - Status code is 200" time="0.000" classname="ToolshopApiTs04PostContact200SendNewContactMessage">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-04 – POST Contact (200 - Send New Contact Message).]]>
+        <![CDATA[Test description: TS-04 - Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:12).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-04.1 - Response is JSON" time="0.000" classname="ToolshopApiTs04PostContact200SendNewContactMessage">
+      <failure type="AssertionFailure" message="expected response body to be a valid json but got error &quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-04 – POST Contact (200 - Send New Contact Message).]]>
+        <![CDATA[Test description: TS-04.1 - Response is JSON.]]>
+        <![CDATA[Error message: expected response body to be a valid json but got error "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response body to be a valid json but got error "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:12).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-04.2 - Response contains the submitted contact information" time="0.000" classname="ToolshopApiTs04PostContact200SendNewContactMessage">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-04 – POST Contact (200 - Send New Contact Message).]]>
+        <![CDATA[Test description: TS-04.2 - Response contains the submitted contact information.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:12).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-04.3 - Request method is POST" time="0.000" classname="ToolshopApiTs04PostContact200SendNewContactMessage"/>
+    <testcase name="TS-04.4 - Request contains required fields" time="0.000" classname="ToolshopApiTs04PostContact200SendNewContactMessage"/>
+    <testcase name="TS-04.5 - Email has a valid format" time="0.000" classname="ToolshopApiTs04PostContact200SendNewContactMessage"/>
+    <testcase name="TS-04.6 - Request fields are not empty" time="0.000" classname="ToolshopApiTs04PostContact200SendNewContactMessage"/>
+    <testcase name="TS-04.7 - Response time is less than 30000 ms" time="0.000" classname="ToolshopApiTs04PostContact200SendNewContactMessage">
+      <failure type="AssertionFailure" message="expected undefined to be a number or a date">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-04 – POST Contact (200 - Send New Contact Message).]]>
+        <![CDATA[Test description: TS-04.7 - Response time is less than 30000 ms.]]>
+        <![CDATA[Error message: expected undefined to be a number or a date.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to be a number or a date
+   at Object.eval sandbox-script.js:8:12).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-05 – POST Category (201 - Store New Category)" id="a55f9347-f726-4aca-b0c5-c0765c8ab8df" timestamp="2026-12-09T20:07:37.186Z" tests="9" failures="8" errors="2" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+testScriptError: "undefined" is not valid JSON
+---
+]]></system-err>
+    <testcase name="TS-05 - Status code is 201" time="0.000" classname="ToolshopApiTs05PostCategory201StoreNewCategory">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-05 – POST Category (201 - Store New Category).]]>
+        <![CDATA[Test description: TS-05 - Status code is 201.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:13).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-05.1 - Response is JSON" time="0.000" classname="ToolshopApiTs05PostCategory201StoreNewCategory">
+      <failure type="AssertionFailure" message="expected response body to be a valid json but got error &quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-05 – POST Category (201 - Store New Category).]]>
+        <![CDATA[Test description: TS-05.1 - Response is JSON.]]>
+        <![CDATA[Error message: expected response body to be a valid json but got error "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response body to be a valid json but got error "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:13).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-05.2 - Response contains required fields" time="0.000" classname="ToolshopApiTs05PostCategory201StoreNewCategory">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-05 – POST Category (201 - Store New Category).]]>
+        <![CDATA[Test description: TS-05.2 - Response contains required fields.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:13).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-05.3 - Response contains the submitted category name" time="0.000" classname="ToolshopApiTs05PostCategory201StoreNewCategory">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-05 – POST Category (201 - Store New Category).]]>
+        <![CDATA[Test description: TS-05.3 - Response contains the submitted category name.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:4:13).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-05.4 - Response contains the submitted slug" time="0.000" classname="ToolshopApiTs05PostCategory201StoreNewCategory">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-05 – POST Category (201 - Store New Category).]]>
+        <![CDATA[Test description: TS-05.4 - Response contains the submitted slug.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:5:13).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-05.5 - Response contains a valid category ID" time="0.000" classname="ToolshopApiTs05PostCategory201StoreNewCategory">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-05 – POST Category (201 - Store New Category).]]>
+        <![CDATA[Test description: TS-05.5 - Response contains a valid category ID.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:6:13).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-05.6 - Response contains a null parent ID" time="0.000" classname="ToolshopApiTs05PostCategory201StoreNewCategory">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-05 – POST Category (201 - Store New Category).]]>
+        <![CDATA[Test description: TS-05.6 - Response contains a null parent ID.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:7:13).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-05.7 - Request method is POST" time="0.000" classname="ToolshopApiTs05PostCategory201StoreNewCategory"/>
+    <testcase name="TS-05.8 - Response time is less than 30000 ms" time="0.000" classname="ToolshopApiTs05PostCategory201StoreNewCategory">
+      <failure type="AssertionFailure" message="expected undefined to be a number or a date">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-05 – POST Category (201 - Store New Category).]]>
+        <![CDATA[Test description: TS-05.8 - Response time is less than 30000 ms.]]>
+        <![CDATA[Error message: expected undefined to be a number or a date.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to be a number or a date
+   at Object.eval sandbox-script.js:9:13).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-06: GET Search Categories" id="7b31f3be-4e3a-4337-8fa8-81abd79169bc" timestamp="2026-12-09T20:07:37.186Z" tests="10" failures="9" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="TS-06 - Status code is 200" time="0.000" classname="ToolshopApiTs06GetSearchCategories">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-06: GET Search Categories.]]>
+        <![CDATA[Test description: TS-06 - Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:14).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-06.1 - Response is JSON" time="0.000" classname="ToolshopApiTs06GetSearchCategories">
+      <failure type="AssertionFailure" message="expected response body to be a valid json but got error &quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-06: GET Search Categories.]]>
+        <![CDATA[Test description: TS-06.1 - Response is JSON.]]>
+        <![CDATA[Error message: expected response body to be a valid json but got error "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response body to be a valid json but got error "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:14).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-06.2 - Response is an array" time="0.000" classname="ToolshopApiTs06GetSearchCategories">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-06: GET Search Categories.]]>
+        <![CDATA[Test description: TS-06.2 - Response is an array.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:14).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-06.3 - Response contains the searched category" time="0.000" classname="ToolshopApiTs06GetSearchCategories">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-06: GET Search Categories.]]>
+        <![CDATA[Test description: TS-06.3 - Response contains the searched category.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:4:14).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-06.4 - Response contains a valid category ID" time="0.000" classname="ToolshopApiTs06GetSearchCategories">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-06: GET Search Categories.]]>
+        <![CDATA[Test description: TS-06.4 - Response contains a valid category ID.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:5:14).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-06.5 - Response contains the expected category name" time="0.000" classname="ToolshopApiTs06GetSearchCategories">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-06: GET Search Categories.]]>
+        <![CDATA[Test description: TS-06.5 - Response contains the expected category name.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:6:14).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-06.6 - Response contains a valid category slug" time="0.000" classname="ToolshopApiTs06GetSearchCategories">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-06: GET Search Categories.]]>
+        <![CDATA[Test description: TS-06.6 - Response contains a valid category slug.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:7:14).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-06.7 - Response contains the parent ID field" time="0.000" classname="ToolshopApiTs06GetSearchCategories">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-06: GET Search Categories.]]>
+        <![CDATA[Test description: TS-06.7 - Response contains the parent ID field.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:8:14).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-06.8 - Request method is GET" time="0.000" classname="ToolshopApiTs06GetSearchCategories"/>
+    <testcase name="TS-06.9 - Response time is less than 30000 ms" time="0.000" classname="ToolshopApiTs06GetSearchCategories">
+      <failure type="AssertionFailure" message="expected undefined to be a number or a date">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-06: GET Search Categories.]]>
+        <![CDATA[Test description: TS-06.9 - Response time is less than 30000 ms.]]>
+        <![CDATA[Error message: expected undefined to be a number or a date.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to be a number or a date
+   at Object.eval sandbox-script.js:10:14).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-07: GET Retrieve Category Tree" id="11d30b79-d07e-4799-b174-66970d776db9" timestamp="2026-12-09T20:07:37.186Z" tests="10" failures="9" errors="1" time="0.000">
+    <system-err><![CDATA[Iteration: 0
+RequestError: Error: getaddrinfo ENOTFOUND {{base_url}}
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)
+
+---
+]]></system-err>
+    <testcase name="TS-07 - Status code is 200" time="0.000" classname="ToolshopApiTs07GetRetrieveCategoryTree">
+      <failure type="AssertionFailure" message="expected PostmanResponse{ …(5) } to have property 'code'">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-07: GET Retrieve Category Tree.]]>
+        <![CDATA[Test description: TS-07 - Status code is 200.]]>
+        <![CDATA[Error message: expected PostmanResponse{ …(5) } to have property 'code'.]]>
+        <![CDATA[Stacktrace: AssertionError: expected PostmanResponse{ …(5) } to have property 'code'
+   at Object.eval sandbox-script.js:1:15).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-07.1 - Response is JSON" time="0.000" classname="ToolshopApiTs07GetRetrieveCategoryTree">
+      <failure type="AssertionFailure" message="expected response body to be a valid json but got error &quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-07: GET Retrieve Category Tree.]]>
+        <![CDATA[Test description: TS-07.1 - Response is JSON.]]>
+        <![CDATA[Error message: expected response body to be a valid json but got error "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: AssertionError: expected response body to be a valid json but got error "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:2:15).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-07.2 - Response is an object" time="0.000" classname="ToolshopApiTs07GetRetrieveCategoryTree">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-07: GET Retrieve Category Tree.]]>
+        <![CDATA[Test description: TS-07.2 - Response is an object.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:3:15).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-07.3 - Response contains required fields" time="0.000" classname="ToolshopApiTs07GetRetrieveCategoryTree">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-07: GET Retrieve Category Tree.]]>
+        <![CDATA[Test description: TS-07.3 - Response contains required fields.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:4:15).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-07.4 - Response contains the requested category ID" time="0.000" classname="ToolshopApiTs07GetRetrieveCategoryTree">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-07: GET Retrieve Category Tree.]]>
+        <![CDATA[Test description: TS-07.4 - Response contains the requested category ID.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:5:15).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-07.5 - Response contains the expected category name" time="0.000" classname="ToolshopApiTs07GetRetrieveCategoryTree">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-07: GET Retrieve Category Tree.]]>
+        <![CDATA[Test description: TS-07.5 - Response contains the expected category name.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:6:15).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-07.6 - Response contains a valid category slug" time="0.000" classname="ToolshopApiTs07GetRetrieveCategoryTree">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-07: GET Retrieve Category Tree.]]>
+        <![CDATA[Test description: TS-07.6 - Response contains a valid category slug.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:7:15).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-07.7 - Response contains subcategories as an array" time="0.000" classname="ToolshopApiTs07GetRetrieveCategoryTree">
+      <failure type="AssertionFailure" message="&quot;undefined&quot; is not valid JSON">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-07: GET Retrieve Category Tree.]]>
+        <![CDATA[Test description: TS-07.7 - Response contains subcategories as an array.]]>
+        <![CDATA[Error message: "undefined" is not valid JSON.]]>
+        <![CDATA[Stacktrace: JSONError: "undefined" is not valid JSON
+   at Object.eval sandbox-script.js:8:15).]]>
+      </failure>
+    </testcase>
+    <testcase name="TS-07.8 - Request method is GET" time="0.000" classname="ToolshopApiTs07GetRetrieveCategoryTree"/>
+    <testcase name="TS-07.9 - Response time is less than 30000 ms" time="0.000" classname="ToolshopApiTs07GetRetrieveCategoryTree">
+      <failure type="AssertionFailure" message="expected undefined to be a number or a date">
+        <![CDATA[Failed 1 times.]]>
+        <![CDATA[Collection JSON ID: ea31199e-bedd-43cd-afe5-d1320f56c912.]]>
+        <![CDATA[Collection name: QA Automation API Tests.]]>
+        <![CDATA[Request name: Toolshop API / TS-07: GET Retrieve Category Tree.]]>
+        <![CDATA[Test description: TS-07.9 - Response time is less than 30000 ms.]]>
+        <![CDATA[Error message: expected undefined to be a number or a date.]]>
+        <![CDATA[Stacktrace: AssertionError: expected undefined to be a number or a date
+   at Object.eval sandbox-script.js:10:15).]]>
+      </failure>
+    </testcase>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,1539 @@
+{
+  "info": {
+    "_postman_id": "ea31199e-bedd-43cd-afe5-d1320f56c912",
+    "name": "QA Automation API Tests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "57139494",
+    "_collection_link": "https://go.postman.co/collection/57139494-ea31199e-bedd-43cd-afe5-d1320f56c912?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "TestYard API",
+      "item": [
+        {
+          "name": "TY-01 - POST Echo",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "",
+                  "// TY-01: Validate HTTP status",
+                  "pm.test(\"TY-01 - Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "// TY-01: Validate response content type",
+                  "pm.test(\"TY-01.1 - Response is JSON\", function () {",
+                  "    pm.expect(pm.response.headers.get(\"Content-Type\"))",
+                  "        .to.include(\"application/json\");",
+                  "});",
+                  "",
+                  "// TY-01: Validate success property",
+                  "pm.test(\"TY-01.2 - Response indicates success\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.success).to.eql(true);",
+                  "});",
+                  "",
+                  "// TY-01: Validate HTTP method",
+                  "pm.test(\"TY-01.3 - Request method is POST\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.data.method).to.eql(\"POST\");",
+                  "});",
+                  "",
+                  "// TY-01: Validate echoed body",
+                  "pm.test(\"TY-01.4 - Response contains the expected body\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.data.body).to.deep.equal({",
+                  "        hello: \"world\"",
+                  "    });",
+                  "});",
+                  ""
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "X-Sandbox",
+                "value": "utp0ehhui"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"hello\": \"world\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/echo",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "echo"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TY-02 - PUT Echo",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "",
+                  "// TY-02: Validate HTTP status",
+                  "pm.test(\"TY-02 - Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "// TY-02.1: Validate response content type",
+                  "pm.test(\"TY-02.1 - Response is JSON\", function () {",
+                  "    pm.expect(pm.response.headers.get(\"Content-Type\"))",
+                  "        .to.include(\"application/json\");",
+                  "});",
+                  "",
+                  "// TY-02.2: Validate success property",
+                  "pm.test(\"TY-02.2 - Response indicates success\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.success).to.eql(true);",
+                  "});",
+                  "",
+                  "// TY-02.3: Validate HTTP method",
+                  "pm.test(\"TY-02.3 - Request method is PUT\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.data.method).to.eql(\"PUT\");",
+                  "});",
+                  "",
+                  "// TY-02.4: Validate echoed body",
+                  "pm.test(\"TY-02.4 - Response contains the expected body\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.data.body).to.deep.equal({",
+                  "        hello: \"world\"",
+                  "    });",
+                  "});",
+                  "",
+                  "// TY-02.5: Validate sandbox ID",
+                  "pm.test(\"TY-02.5 - Request contains the correct sandbox ID\", function () {",
+                  "    pm.expect(pm.request.headers.get(\"X-Sandbox\"))",
+                  "        .to.eql(\"utp0ehhui\");",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "X-Sandbox",
+                "value": "utp0ehhui"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"hello\": \"world\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/echo",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "echo"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TY-03 - DELETE Echo",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "",
+                  "// TY-03 - Status code is 200",
+                  "pm.test(\"TY-03 - Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "// TY-03.1 - Response is JSON",
+                  "pm.test(\"TY-03.1 - Response is JSON\", function () {",
+                  "    pm.response.to.be.json;",
+                  "});",
+                  "",
+                  "// TY-03.2 - Response indicates success",
+                  "pm.test(\"TY-03.2 - Response indicates success\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.success).to.eql(true);",
+                  "    pm.expect(response.status).to.eql(200);",
+                  "    pm.expect(response.message).to.eql(\"Echo\");",
+                  "});",
+                  "",
+                  "// TY-03.3 - Request method is DELETE",
+                  "pm.test(\"TY-03.3 - Request method is DELETE\", function () {",
+                  "    pm.expect(pm.request.method).to.eql(\"DELETE\");",
+                  "});",
+                  "",
+                  "// TY-03.4 - Response contains the expected body",
+                  "pm.test(\"TY-03.4 - Response contains the expected body\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.data.body).to.eql({",
+                  "        hello: \"world\"",
+                  "    });",
+                  "});",
+                  "",
+                  "// TY-03.5 - Response contains the correct HTTP method",
+                  "pm.test(\"TY-03.5 - Response contains the correct HTTP method\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.data.method).to.eql(\"DELETE\");",
+                  "});",
+                  "",
+                  "// TY-03.6 - Response contains the correct sandbox ID",
+                  "pm.test(\"TY-03.6 - Response contains the correct sandbox ID\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.data.headers[\"x-sandbox\"]).to.eql(\"utp0ehhui\");",
+                  "});",
+                  "",
+                  "// TY-03.7 - Response contains an empty query object",
+                  "pm.test(\"TY-03.7 - Response contains an empty query object\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.data.query).to.eql({});",
+                  "});",
+                  "",
+                  "// TY-03.8 - Response time is acceptable",
+                  "pm.test(\"TY-03.8 - Response time is less than 30000 ms\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(30000);",
+                  "});",
+                  ""
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "X-Sandbox",
+                "value": "utp0ehhui"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"hello\": \"world\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/echo",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "echo"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TY-04 - GET Files (404 - File Not Found)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "",
+                  "// TY-04 - Status code is 404",
+                  "pm.test(\"TY-04 - Status code is 404\", function () {",
+                  "    pm.response.to.have.status(404);",
+                  "});",
+                  "",
+                  "// TY-04.1 - Response is JSON",
+                  "pm.test(\"TY-04.1 - Response is JSON\", function () {",
+                  "    pm.response.to.be.json;",
+                  "});",
+                  "",
+                  "// TY-04.2 - Response indicates failure",
+                  "pm.test(\"TY-04.2 - Response indicates failure\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.success).to.eql(false);",
+                  "    pm.expect(response.status).to.eql(404);",
+                  "});",
+                  "",
+                  "// TY-04.3 - Response contains the expected error message",
+                  "pm.test(\"TY-04.3 - Response contains the expected error message\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.message).to.eql(",
+                  "        \"File not found. Try sample.csv, sample.json or sample.txt\"",
+                  "    );",
+                  "});",
+                  "",
+                  "// TY-04.4 - Request method is GET",
+                  "pm.test(\"TY-04.4 - Request method is GET\", function () {",
+                  "    pm.expect(pm.request.method).to.eql(\"GET\");",
+                  "});",
+                  "",
+                  "// TY-04.5 - Request uses the correct endpoint",
+                  "pm.test(\"TY-04.5 - Request uses the correct endpoint\", function () {",
+                  "    pm.expect(pm.request.url.getPath()).to.eql(\"/api/files/1\");",
+                  "});",
+                  "",
+                  "// TY-04.6 - Response contains the correct sandbox ID",
+                  "pm.test(\"TY-04.6 - Response contains the correct sandbox ID\", function () {",
+                  "    const responseSandbox = pm.response.headers.get(\"X-Sandbox\");",
+                  "",
+                  "    pm.expect(responseSandbox).to.eql(\"utp0ehhui\");",
+                  "});",
+                  "",
+                  "// TY-04.7 - Response time is less than 30000 ms",
+                  "pm.test(\"TY-04.7 - Response time is less than 30000 ms\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(30000);",
+                  "});",
+                  ""
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-Sandbox",
+                "value": "utp0ehhui"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/files/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "files",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TY-05 - GET Users (200 - List Users)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "",
+                  "// TY-05 - Status code is 200",
+                  "pm.test(\"TY-05 - Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "// TY-05.1 - Response is JSON",
+                  "pm.test(\"TY-05.1 - Response is JSON\", function () {",
+                  "    pm.response.to.be.json;",
+                  "});",
+                  "",
+                  "// TY-05.2 - Response indicates success",
+                  "pm.test(\"TY-05.2 - Response indicates success\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.success).to.eql(true);",
+                  "    pm.expect(response.status).to.eql(200);",
+                  "    pm.expect(response.message).to.eql(\"Users\");",
+                  "});",
+                  "",
+                  "// TY-05.3 - Response contains pagination information",
+                  "pm.test(\"TY-05.3 - Response contains pagination information\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.page).to.eql(1);",
+                  "    pm.expect(response.per_page).to.eql(5);",
+                  "    pm.expect(response.total).to.eql(12);",
+                  "    pm.expect(response.total_pages).to.eql(3);",
+                  "});",
+                  "",
+                  "// TY-05.4 - Response contains a list of users",
+                  "pm.test(\"TY-05.4 - Response contains a list of users\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.data).to.be.an(\"array\");",
+                  "    pm.expect(response.data).to.have.lengthOf(5);",
+                  "});",
+                  "",
+                  "// TY-05.5 - Users contain the required fields",
+                  "pm.test(\"TY-05.5 - Users contain the required fields\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    response.data.forEach(function (user) {",
+                  "        pm.expect(user).to.have.property(\"id\");",
+                  "        pm.expect(user).to.have.property(\"name\");",
+                  "        pm.expect(user).to.have.property(\"job\");",
+                  "        pm.expect(user).to.have.property(\"email\");",
+                  "        pm.expect(user).to.have.property(\"createdAt\");",
+                  "    });",
+                  "});",
+                  "",
+                  "// TY-05.6 - First user contains the expected information",
+                  "pm.test(\"TY-05.6 - First user contains the expected information\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const firstUser = response.data[0];",
+                  "",
+                  "    pm.expect(firstUser.id).to.eql(1);",
+                  "    pm.expect(firstUser.name).to.eql(\"Asha Verma\");",
+                  "    pm.expect(firstUser.job).to.eql(\"QA Engineer\");",
+                  "    pm.expect(firstUser.email).to.eql(\"asha.verma@example.test\");",
+                  "});",
+                  "",
+                  "",
+                  "// TY-05.7 - Response contains the correct sandbox ID",
+                  "pm.test(\"TY-05.7 - Response contains the correct sandbox ID\", function () {",
+                  "    pm.expect(pm.response.headers.get(\"X-Sandbox\")).to.eql(\"public\");",
+                  "});",
+                  "",
+                  "",
+                  "// TY-05.8 - Response time is less than 30000 ms",
+                  "pm.test(\"TY-05.8 - Response time is less than 30000 ms\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(30000);",
+                  "});",
+                  ""
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Sandbox",
+                "value": "utp0ehhui"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/users",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TY-06 - POST Users (201 - Create User)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "",
+                  "// TY-06 - Status code is 201",
+                  "pm.test(\"TY-06 - Status code is 201\", function () {",
+                  "    pm.response.to.have.status(201);",
+                  "});",
+                  "",
+                  "// TY-06.1 - Response is JSON",
+                  "pm.test(\"TY-06.1 - Response is JSON\", function () {",
+                  "    pm.response.to.be.json;",
+                  "});",
+                  "",
+                  "// TY-06.2 - Response indicates success",
+                  "pm.test(\"TY-06.2 - Response indicates success\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.success).to.eql(true);",
+                  "    pm.expect(response.status).to.eql(201);",
+                  "    pm.expect(response.message).to.eql(\"User created\");",
+                  "});",
+                  "",
+                  "// TY-06.3 - Response contains the created user",
+                  "pm.test(\"TY-06.3 - Response contains the created user\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.data).to.be.an(\"object\");",
+                  "    pm.expect(response.data).to.have.property(\"id\");",
+                  "    pm.expect(response.data).to.have.property(\"name\");",
+                  "    pm.expect(response.data).to.have.property(\"job\");",
+                  "    pm.expect(response.data).to.have.property(\"email\");",
+                  "    pm.expect(response.data).to.have.property(\"createdAt\");",
+                  "});",
+                  "",
+                  "// TY-06.4 - Created user contains the expected information",
+                  "pm.test(\"TY-06.4 - Created user contains the expected information\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const user = response.data;",
+                  "",
+                  "    pm.expect(user.name).to.eql(\"Nina QA\");",
+                  "    pm.expect(user.job).to.eql(\"SDET\");",
+                  "    pm.expect(user.email).to.eql(\"nina@example.test\");",
+                  "});",
+                  "",
+                  "// TY-06.5 - Response data matches the request body",
+                  "pm.test(\"TY-06.5 - Response data matches the request body\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const requestBody = JSON.parse(pm.request.body.raw);",
+                  "",
+                  "    pm.expect(response.data.name).to.eql(requestBody.name);",
+                  "    pm.expect(response.data.job).to.eql(requestBody.job);",
+                  "    pm.expect(response.data.email).to.eql(requestBody.email);",
+                  "});",
+                  "",
+                  "// TY-06.6 - Created user has a valid ID",
+                  "pm.test(\"TY-06.6 - Created user has a valid ID\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.data.id).to.be.a(\"number\");",
+                  "    pm.expect(response.data.id).to.be.above(0);",
+                  "});",
+                  "",
+                  "// TY-06.7 - Created user has a valid creation date",
+                  "pm.test(\"TY-06.7 - Created user has a valid creation date\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const createdAt = response.data.createdAt;",
+                  "",
+                  "    pm.expect(createdAt).to.be.a(\"string\");",
+                  "    pm.expect(Date.parse(createdAt)).to.not.be.NaN;",
+                  "});",
+                  "",
+                  "// TY-06.8 - Response contains the correct sandbox ID",
+                  "pm.test(\"TY-06.8 - Response contains the correct sandbox ID\", function () {",
+                  "    pm.expect(pm.response.headers.get(\"X-Sandbox\")).to.eql(\"utp0ehhui\");",
+                  "});",
+                  "",
+                  "// TY-06.9 - Response time is less than 30000 ms",
+                  "pm.test(\"TY-06.9 - Response time is less than 30000 ms\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(30000);",
+                  "});",
+                  ""
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "X-Sandbox",
+                "value": "utp0ehhui"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"Nina QA\",\n    \"job\": \"SDET\",\n    \"email\": \"nina@example.test\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/users",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TY-07 - PUT Users (200 - Update User)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "",
+                  "// TY-07 - Status code is 200",
+                  "pm.test(\"TY-07 - Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "// TY-07.1 - Response is JSON",
+                  "pm.test(\"TY-07.1 - Response is JSON\", function () {",
+                  "    pm.response.to.be.json;",
+                  "});",
+                  "",
+                  "// TY-07.2 - Response indicates success",
+                  "pm.test(\"TY-07.2 - Response indicates success\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.success).to.eql(true);",
+                  "    pm.expect(response.status).to.eql(200);",
+                  "    pm.expect(response.message).to.eql(\"User replaced\");",
+                  "});",
+                  "",
+                  "// TY-07.3 - Response contains the updated user",
+                  "pm.test(\"TY-07.3 - Response contains the updated user\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const user = response.data;",
+                  "",
+                  "    pm.expect(user).to.be.an(\"object\");",
+                  "    pm.expect(user).to.have.property(\"id\");",
+                  "    pm.expect(user).to.have.property(\"name\");",
+                  "    pm.expect(user).to.have.property(\"job\");",
+                  "    pm.expect(user).to.have.property(\"email\");",
+                  "    pm.expect(user).to.have.property(\"createdAt\");",
+                  "    pm.expect(user).to.have.property(\"updatedAt\");",
+                  "});",
+                  "",
+                  "// TY-07.4 - Updated user contains the expected information",
+                  "pm.test(\"TY-07.4 - Updated user contains the expected information\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const user = response.data;",
+                  "",
+                  "    pm.expect(user.id).to.eql(1);",
+                  "    pm.expect(user.name).to.eql(\"Nina QA\");",
+                  "    pm.expect(user.job).to.eql(\"Lead\");",
+                  "    pm.expect(user.email).to.eql(\"nina@example.test\");",
+                  "});",
+                  "",
+                  "// TY-07.5 - Response data matches the request body",
+                  "pm.test(\"TY-07.5 - Response data matches the request body\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const user = response.data;",
+                  "    const requestBody = JSON.parse(pm.request.body.raw);",
+                  "",
+                  "    pm.expect(user.name).to.eql(requestBody.name);",
+                  "    pm.expect(user.job).to.eql(requestBody.job);",
+                  "    pm.expect(user.email).to.eql(requestBody.email);",
+                  "});",
+                  "",
+                  "// TY-07.6 - User contains valid creation and update dates",
+                  "pm.test(\"TY-07.6 - User contains valid creation and update dates\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const user = response.data;",
+                  "",
+                  "    pm.expect(user.createdAt).to.be.a(\"string\");",
+                  "    pm.expect(Date.parse(user.createdAt)).to.not.be.NaN;",
+                  "",
+                  "    pm.expect(user.updatedAt).to.be.a(\"string\");",
+                  "    pm.expect(Date.parse(user.updatedAt)).to.not.be.NaN;",
+                  "});",
+                  "",
+                  "// TY-07.7 - Request uses the correct HTTP method and endpoint",
+                  "pm.test(\"TY-07.7 - Request uses the correct HTTP method and endpoint\", function () {",
+                  "    pm.expect(pm.request.method).to.eql(\"PUT\");",
+                  "    pm.expect(pm.request.url.getPath()).to.eql(\"/api/users/1\");",
+                  "});",
+                  "",
+                  "// TY-07.8 - Response contains the correct sandbox ID",
+                  "pm.test(\"TY-07.8 - Response contains the correct sandbox ID\", function () {",
+                  "    pm.expect(pm.response.headers.get(\"X-Sandbox\")).to.eql(\"utp0ehhui\");",
+                  "});",
+                  "",
+                  "// TY-07.9 - Response time is less than 30000 ms",
+                  "pm.test(\"TY-07.9 - Response time is less than 30000 ms\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(30000);",
+                  "});",
+                  ""
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "X-Sandbox",
+                "value": "utp0ehhui"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"Nina QA\",\n    \"job\": \"Lead\",\n    \"email\": \"nina@example.test\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/users/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "users",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TY-08 - GET Products (200 - List Products)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "",
+                  "// TY-08 - Status code is 200",
+                  "pm.test(\"TY-08 - Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "// TY-08.1 - Response is JSON",
+                  "pm.test(\"TY-08.1 - Response is JSON\", function () {",
+                  "    pm.response.to.be.json;",
+                  "});",
+                  "",
+                  "// TY-08.2 - Response indicates success",
+                  "pm.test(\"TY-08.2 - Response indicates success\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.success).to.eql(true);",
+                  "    pm.expect(response.status).to.eql(200);",
+                  "    pm.expect(response.message).to.eql(\"Products\");",
+                  "});",
+                  "",
+                  "// TY-08.3 - Response contains pagination information",
+                  "pm.test(\"TY-08.3 - Response contains pagination information\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.page).to.eql(1);",
+                  "    pm.expect(response.limit).to.eql(12);",
+                  "    pm.expect(response.total).to.eql(20);",
+                  "    pm.expect(response.total_pages).to.eql(2);",
+                  "});",
+                  "",
+                  "// TY-08.4 - Response contains a list of products",
+                  "pm.test(\"TY-08.4 - Response contains a list of products\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.data).to.be.an(\"array\");",
+                  "    pm.expect(response.data).to.have.lengthOf(12);",
+                  "});",
+                  "",
+                  "// TY-08.5 - Products contain the required fields",
+                  "pm.test(\"TY-08.5 - Products contain the required fields\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    response.data.forEach(function (product) {",
+                  "        pm.expect(product).to.have.property(\"id\");",
+                  "        pm.expect(product).to.have.property(\"name\");",
+                  "        pm.expect(product).to.have.property(\"category\");",
+                  "        pm.expect(product).to.have.property(\"price\");",
+                  "        pm.expect(product).to.have.property(\"emoji\");",
+                  "        pm.expect(product).to.have.property(\"rating\");",
+                  "        pm.expect(product).to.have.property(\"stock\");",
+                  "    });",
+                  "});",
+                  "",
+                  "// TY-08.6 - Products contain valid data types",
+                  "pm.test(\"TY-08.6 - Products contain valid data types\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    response.data.forEach(function (product) {",
+                  "        pm.expect(product.id).to.be.a(\"number\");",
+                  "        pm.expect(product.name).to.be.a(\"string\");",
+                  "        pm.expect(product.category).to.be.a(\"string\");",
+                  "        pm.expect(product.price).to.be.a(\"number\");",
+                  "        pm.expect(product.emoji).to.be.a(\"string\");",
+                  "        pm.expect(product.rating).to.be.a(\"number\");",
+                  "        pm.expect(product.stock).to.be.a(\"number\");",
+                  "    });",
+                  "});",
+                  "",
+                  "// TY-08.7 - Products contain valid prices, ratings and stock",
+                  "pm.test(\"TY-08.7 - Products contain valid prices, ratings and stock\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    response.data.forEach(function (product) {",
+                  "        pm.expect(product.price).to.be.at.least(0);",
+                  "        pm.expect(product.rating).to.be.within(0, 5);",
+                  "        pm.expect(product.stock).to.be.at.least(0);",
+                  "    });",
+                  "});",
+                  "",
+                  "// TY-08.8 - First product contains the expected information",
+                  "pm.test(\"TY-08.8 - First product contains the expected information\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const firstProduct = response.data[0];",
+                  "",
+                  "    pm.expect(firstProduct.id).to.eql(1);",
+                  "    pm.expect(firstProduct.name).to.eql(\"Mechanical Keyboard\");",
+                  "    pm.expect(firstProduct.category).to.eql(\"Electronics\");",
+                  "    pm.expect(firstProduct.price).to.eql(89.99);",
+                  "    pm.expect(firstProduct.rating).to.eql(3.4);",
+                  "    pm.expect(firstProduct.stock).to.eql(3);",
+                  "});",
+                  "",
+                  "// TY-08.9 - Response contains the correct sandbox ID",
+                  "pm.test(\"TY-08.9 - Response contains the correct sandbox ID\", function () {",
+                  "    pm.expect(pm.response.headers.get(\"X-Sandbox\")).to.eql(\"utp0ehhui\");",
+                  "});",
+                  "",
+                  "// TY-08.10 - Response time is less than 30000 ms",
+                  "pm.test(\"TY-08.10 - Response time is less than 30000 ms\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(30000);",
+                  "});",
+                  ""
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-Sandbox",
+                "value": "utp0ehhui"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/products",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "products"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Toolshop API",
+      "item": [
+        {
+          "name": "TS-01 - POST Create Cart (201 - Created)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// CART-01 - Status code is 201",
+                  "pm.test(\"CART-01 - Status code is 201\", function () {",
+                  "    pm.response.to.have.status(201);",
+                  "});",
+                  "",
+                  "// CART-01.1 - Response is JSON",
+                  "pm.test(\"CART-01.1 - Response is JSON\", function () {",
+                  "    pm.response.to.be.json;",
+                  "});",
+                  "",
+                  "// CART-01.2 - Response contains cart ID",
+                  "pm.test(\"CART-01.2 - Response contains cart ID\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response).to.have.property(\"id\");",
+                  "    pm.expect(response.id).to.be.a(\"string\");",
+                  "    pm.expect(response.id).to.not.be.empty;",
+                  "});",
+                  "",
+                  "// CART-01.3 - Cart ID has a valid format",
+                  "pm.test(\"CART-01.3 - Cart ID is a valid string\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.id).to.match(/^[a-zA-Z0-9]+$/);",
+                  "});",
+                  "",
+                  "// CART-01.4 - Save cart ID as environment variable",
+                  "pm.test(\"CART-01.4 - Cart ID is saved successfully\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.environment.set(\"cartId\", response.id);",
+                  "",
+                  "    pm.expect(pm.environment.get(\"cartId\")).to.eql(response.id);",
+                  "});",
+                  "",
+                  "// CART-01.5 - Response time is less than 30000 ms",
+                  "pm.test(\"CART-01.5 - Response time is less than 30000 ms\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(30000);",
+                  "});",
+                  "",
+                  "// Save Cart ID for future requests",
+                  "const response = pm.response.json();",
+                  "",
+                  "pm.environment.set(\"cartId\", response.id);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/carts",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "carts"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TS-02 – GET Cart (200 - Retrieve Specific Cart)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// TS-02 - Status code is 200",
+                  "pm.test(\"TS-02 - Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "// TS-02.1 - Response is JSON",
+                  "pm.test(\"TS-02.1 - Response is JSON\", function () {",
+                  "    pm.response.to.be.json;",
+                  "});",
+                  "",
+                  "// TS-02.2 - Response contains cart ID",
+                  "pm.test(\"TS-02.2 - Response contains cart ID\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response).to.have.property(\"id\");",
+                  "    pm.expect(response.id).to.be.a(\"string\");",
+                  "    pm.expect(response.id).to.not.be.empty;",
+                  "});",
+                  "",
+                  "// TS-02.3 - Cart ID matches the requested cart",
+                  "pm.test(\"TS-02.3 - Cart ID matches the requested cart\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const expectedCartId = pm.environment.get(\"cartId\");",
+                  "",
+                  "    pm.expect(response.id).to.eql(expectedCartId);",
+                  "});",
+                  "",
+                  "// TS-02.4 - Response time is less than 30000 ms",
+                  "pm.test(\"TS-02.4 - Response time is less than 30000 ms\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(30000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/carts/{{cartId}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "carts",
+                "{{cartId}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TS-03 - DELETE Cart (204 - Delete Cart)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// TS-04 - Status code is 204",
+                  "pm.test(\"TS-03 - Status code is 204\", function () {",
+                  "    pm.response.to.have.status(204);",
+                  "});",
+                  "",
+                  "// TS-04.1 - Response body is empty",
+                  "pm.test(\"TS-03.1 - Response body is empty\", function () {",
+                  "    pm.expect(pm.response.text()).to.be.empty;",
+                  "});",
+                  "",
+                  "// TS-04.2 - Request method is DELETE",
+                  "pm.test(\"TS-03.2 - Request method is DELETE\", function () {",
+                  "    pm.expect(pm.request.method).to.eql(\"DELETE\");",
+                  "});",
+                  "",
+                  "// TS-04.3 - Request URL contains the expected Cart ID",
+                  "pm.test(\"TS-03.3 - Request URL contains the expected Cart ID\", function () {",
+                  "    const expectedCartId = pm.environment.get(\"cartId\");",
+                  "    const requestUrl = pm.variables.replaceIn(pm.request.url.toString());",
+                  "",
+                  "    pm.expect(requestUrl).to.include(\"/carts/\" + expectedCartId);",
+                  "});",
+                  "",
+                  "// TS-04.4 - Response time is less than 30000 ms",
+                  "pm.test(\"TS-03.4 - Response time is less than 30000 ms\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(30000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/carts/{{cartId}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "carts",
+                "{{cartId}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TS-04 – POST Contact (200 - Send New Contact Message)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// TS-04 - Status code is 200",
+                  "pm.test(\"TS-04 - Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "// TS-04.1 - Response is JSON",
+                  "pm.test(\"TS-04.1 - Response is JSON\", function () {",
+                  "    pm.response.to.be.json;",
+                  "});",
+                  "",
+                  "// TS-04.2 - Response contains the submitted contact information",
+                  "pm.test(\"TS-04.2 - Response contains the submitted contact information\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const body = JSON.parse(pm.request.body.raw);",
+                  "",
+                  "    pm.expect(response.name).to.eql(body.name);",
+                  "    pm.expect(response.email).to.eql(body.email);",
+                  "    pm.expect(response.subject).to.eql(body.subject);",
+                  "    pm.expect(response.message).to.eql(body.message);",
+                  "});",
+                  "",
+                  "// TS-04.3 - Request method is POST",
+                  "pm.test(\"TS-04.3 - Request method is POST\", function () {",
+                  "    pm.expect(pm.request.method).to.eql(\"POST\");",
+                  "});",
+                  "",
+                  "// TS-04.4 - Request contains required fields",
+                  "pm.test(\"TS-04.4 - Request contains required fields\", function () {",
+                  "    const body = JSON.parse(pm.request.body.raw);",
+                  "",
+                  "    pm.expect(body).to.have.property(\"name\");",
+                  "    pm.expect(body).to.have.property(\"email\");",
+                  "    pm.expect(body).to.have.property(\"subject\");",
+                  "    pm.expect(body).to.have.property(\"message\");",
+                  "});",
+                  "",
+                  "// TS-04.5 - Email has a valid format",
+                  "pm.test(\"TS-04.5 - Email has a valid format\", function () {",
+                  "    const body = JSON.parse(pm.request.body.raw);",
+                  "",
+                  "    pm.expect(body.email).to.match(",
+                  "        /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/",
+                  "    );",
+                  "});",
+                  "",
+                  "// TS-04.6 - Request fields are not empty",
+                  "pm.test(\"TS-04.6 - Request fields are not empty\", function () {",
+                  "    const body = JSON.parse(pm.request.body.raw);",
+                  "",
+                  "    pm.expect(body.name.trim()).to.not.be.empty;",
+                  "    pm.expect(body.email.trim()).to.not.be.empty;",
+                  "    pm.expect(body.subject.trim()).to.not.be.empty;",
+                  "    pm.expect(body.message.trim()).to.not.be.empty;",
+                  "});",
+                  "",
+                  "// TS-04.7 - Response time is less than 30000 ms",
+                  "pm.test(\"TS-04.7 - Response time is less than 30000 ms\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(30000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"John Doe\",\n    \"email\": \"john@doe.example\",\n    \"subject\": \"website\",\n    \"message\": \"Something is wrong with the website.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/messages",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "messages"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TS-05 – POST Category (201 - Store New Category)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "",
+                  "// TS-05 - Status code is 201",
+                  "pm.test(\"TS-05 - Status code is 201\", function () {",
+                  "    pm.response.to.have.status(201);",
+                  "});",
+                  "",
+                  "// TS-05.1 - Response is JSON",
+                  "pm.test(\"TS-05.1 - Response is JSON\", function () {",
+                  "    pm.response.to.be.json;",
+                  "});",
+                  "",
+                  "",
+                  " // TS-05.2 - Response contains required fields",
+                  "pm.test(\"TS-05.2 - Response contains required fields\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response).to.have.property(\"id\");",
+                  "    pm.expect(response).to.have.property(\"parent_id\");",
+                  "    pm.expect(response).to.have.property(\"name\");",
+                  "    pm.expect(response).to.have.property(\"slug\");",
+                  "});",
+                  "",
+                  "// TS-05.3 - Response contains the submitted category name",
+                  "pm.test(\"TS-05.3 - Response contains the submitted category name\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const body = JSON.parse(pm.request.body.raw);",
+                  "",
+                  "    pm.expect(response.name).to.eql(body.name);",
+                  "});",
+                  "",
+                  "// TS-05.4 - Response contains the submitted slug",
+                  "pm.test(\"TS-05.4 - Response contains the submitted slug\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const body = JSON.parse(pm.request.body.raw);",
+                  "",
+                  "    pm.expect(response.slug).to.eql(body.slug);",
+                  "});",
+                  "",
+                  "// TS-05.5 - Response contains a valid category ID",
+                  "pm.test(\"TS-05.5 - Response contains a valid category ID\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.id).to.exist;",
+                  "    pm.expect(response.id).to.be.a(\"string\").and.not.be.empty;",
+                  "});",
+                  "",
+                  "// TS-05.6 - Response contains a null parent ID",
+                  "pm.test(\"TS-05.6 - Response contains a null parent ID\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.parent_id).to.be.null;",
+                  "});",
+                  "",
+                  "// TS-05.7 - Request method is POST",
+                  "pm.test(\"TS-05.7 - Request method is POST\", function () {",
+                  "    pm.expect(pm.request.method).to.eql(\"POST\");",
+                  "});",
+                  "",
+                  "// TS-05.8 - Response time is less than 30000 ms",
+                  "pm.test(\"TS-05.8 - Response time is less than 30000 ms\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(30000);",
+                  "});",
+                  "",
+                  "const response = pm.response.json();",
+                  "",
+                  "pm.environment.set(\"categoryId\", response.id);",
+                  "pm.environment.set(\"categoryName\", response.name);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"QA Category September 2026\",\n    \"slug\": \"qa-category-september-2026\",\n    \"parent_id\": null\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/categories",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "categories"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TS-06: GET Search Categories",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "",
+                  "// TS-06 - Status code is 200",
+                  "pm.test(\"TS-06 - Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "// TS-06.1 - Response is JSON",
+                  "pm.test(\"TS-06.1 - Response is JSON\", function () {",
+                  "    pm.response.to.be.json;",
+                  "});",
+                  "",
+                  "// TS-06.2 - Response is an array",
+                  "pm.test(\"TS-06.2 - Response is an array\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response).to.be.an(\"array\");",
+                  "});",
+                  "",
+                  "// TS-06.3 - Response contains the searched category",
+                  "pm.test(\"TS-06.3 - Response contains the searched category\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const categoryName = pm.environment.get(\"categoryName\");",
+                  "",
+                  "    const category = response.find(item => item.name === categoryName);",
+                  "",
+                  "    pm.expect(category).to.exist;",
+                  "});",
+                  "",
+                  "// TS-06.4 - Response contains a valid category ID",
+                  "pm.test(\"TS-06.4 - Response contains a valid category ID\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const categoryName = pm.environment.get(\"categoryName\");",
+                  "",
+                  "    const category = response.find(item => item.name === categoryName);",
+                  "",
+                  "    pm.expect(category).to.exist;",
+                  "",
+                  "    if (category) {",
+                  "        pm.expect(category.id).to.exist;",
+                  "        pm.expect(category.id.toString()).to.not.be.empty;",
+                  "    }",
+                  "});",
+                  "",
+                  "// TS-06.5 - Response contains the expected category name",
+                  "pm.test(\"TS-06.5 - Response contains the expected category name\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const categoryName = pm.environment.get(\"categoryName\");",
+                  "",
+                  "    const category = response.find(item => item.name === categoryName);",
+                  "",
+                  "    pm.expect(category).to.exist;",
+                  "",
+                  "    if (category) {",
+                  "        pm.expect(category.name).to.eql(categoryName);",
+                  "    }",
+                  "});",
+                  "",
+                  "// TS-06.6 - Response contains a valid category slug",
+                  "pm.test(\"TS-06.6 - Response contains a valid category slug\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const categoryName = pm.environment.get(\"categoryName\");",
+                  "",
+                  "    const category = response.find(item => item.name === categoryName);",
+                  "",
+                  "    pm.expect(category).to.exist;",
+                  "",
+                  "    if (category) {",
+                  "        pm.expect(category.slug).to.be.a(\"string\").and.not.be.empty;",
+                  "    }",
+                  "});",
+                  "",
+                  "// TS-06.7 - Response contains the parent ID field",
+                  "pm.test(\"TS-06.7 - Response contains the parent ID field\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const categoryName = pm.environment.get(\"categoryName\");",
+                  "",
+                  "    const category = response.find(item => item.name === categoryName);",
+                  "",
+                  "    pm.expect(category).to.exist;",
+                  "",
+                  "    if (category) {",
+                  "        pm.expect(category).to.have.property(\"parent_id\");",
+                  "    }",
+                  "});",
+                  "",
+                  "// TS-06.8 - Request method is GET",
+                  "pm.test(\"TS-06.8 - Request method is GET\", function () {",
+                  "    pm.expect(pm.request.method).to.eql(\"GET\");",
+                  "});",
+                  "",
+                  "// TS-06.9 - Response time is less than 30000 ms",
+                  "pm.test(\"TS-06.9 - Response time is less than 30000 ms\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(30000);",
+                  "});",
+                  ""
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/categories/search?q={{categoryName}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "categories",
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "{{categoryName}}",
+                  "description": "Category name to search"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TS-07: GET Retrieve Category Tree",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "",
+                  "// TS-07 - Status code is 200",
+                  "pm.test(\"TS-07 - Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "// TS-07.1 - Response is JSON",
+                  "pm.test(\"TS-07.1 - Response is JSON\", function () {",
+                  "    pm.response.to.be.json;",
+                  "});",
+                  "",
+                  "// TS-07.2 - Response is an object",
+                  "pm.test(\"TS-07.2 - Response is an object\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response).to.be.an(\"object\");",
+                  "    pm.expect(response).to.not.be.an(\"array\");",
+                  "});",
+                  "",
+                  "// TS-07.3 - Response contains required fields",
+                  "pm.test(\"TS-07.3 - Response contains required fields\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response).to.have.property(\"id\");",
+                  "    pm.expect(response).to.have.property(\"parent_id\");",
+                  "    pm.expect(response).to.have.property(\"name\");",
+                  "    pm.expect(response).to.have.property(\"slug\");",
+                  "    pm.expect(response).to.have.property(\"sub_categories\");",
+                  "});",
+                  "",
+                  "// TS-07.4 - Response contains the requested category ID",
+                  "pm.test(\"TS-07.4 - Response contains the requested category ID\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const categoryId = pm.environment.get(\"categoryId\");",
+                  "",
+                  "    pm.expect(response.id).to.exist;",
+                  "    pm.expect(String(response.id)).to.eql(String(categoryId));",
+                  "});",
+                  "",
+                  "// TS-07.5 - Response contains the expected category name",
+                  "pm.test(\"TS-07.5 - Response contains the expected category name\", function () {",
+                  "    const response = pm.response.json();",
+                  "    const categoryName = pm.environment.get(\"categoryName\");",
+                  "",
+                  "    pm.expect(response.name).to.eql(categoryName);",
+                  "});",
+                  "",
+                  "// TS-07.6 - Response contains a valid category slug",
+                  "pm.test(\"TS-07.6 - Response contains a valid category slug\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.slug).to.be.a(\"string\").and.not.be.empty;",
+                  "});",
+                  "",
+                  "// TS-07.7 - Response contains subcategories as an array",
+                  "pm.test(\"TS-07.7 - Response contains subcategories as an array\", function () {",
+                  "    const response = pm.response.json();",
+                  "",
+                  "    pm.expect(response.sub_categories).to.be.an(\"array\");",
+                  "});",
+                  "",
+                  "// TS-07.8 - Request method is GET",
+                  "pm.test(\"TS-07.8 - Request method is GET\", function () {",
+                  "    pm.expect(pm.request.method).to.eql(\"GET\");",
+                  "});",
+                  "",
+                  "// TS-07.9 - Response time is less than 30000 ms",
+                  "pm.test(\"TS-07.9 - Response time is less than 30000 ms\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(30000);",
+                  "});",
+                  ""
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/categories/tree/{{categoryId}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "categories",
+                "tree",
+                "{{categoryId}}"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

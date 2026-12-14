@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="QA Automation API Tests" tests="7" time="8.079">
+  <testsuite name="Toolshop API / TS-01 - POST Create Cart (201 - Created)" id="485cba11-b9f2-43a1-9fae-f4b3d3e8efb1" timestamp="2026-12-09T20:14:48.540Z" tests="6" failures="0" errors="0" time="0.850">
+    <testcase name="CART-01 - Status code is 201" time="0.850" classname="ToolshopApiTs01PostCreateCart201Created"/>
+    <testcase name="CART-01.1 - Response is JSON" time="0.850" classname="ToolshopApiTs01PostCreateCart201Created"/>
+    <testcase name="CART-01.2 - Response contains cart ID" time="0.850" classname="ToolshopApiTs01PostCreateCart201Created"/>
+    <testcase name="CART-01.3 - Cart ID is a valid string" time="0.850" classname="ToolshopApiTs01PostCreateCart201Created"/>
+    <testcase name="CART-01.4 - Cart ID is saved successfully" time="0.850" classname="ToolshopApiTs01PostCreateCart201Created"/>
+    <testcase name="CART-01.5 - Response time is less than 30000 ms" time="0.850" classname="ToolshopApiTs01PostCreateCart201Created"/>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-02 – GET Cart (200 - Retrieve Specific Cart)" id="9d27ef0b-3cfe-448c-bed2-1e905bf993c6" timestamp="2026-12-09T20:14:48.540Z" tests="5" failures="0" errors="0" time="0.829">
+    <testcase name="TS-02 - Status code is 200" time="0.829" classname="ToolshopApiTs02GetCart200RetrieveSpecificCart"/>
+    <testcase name="TS-02.1 - Response is JSON" time="0.829" classname="ToolshopApiTs02GetCart200RetrieveSpecificCart"/>
+    <testcase name="TS-02.2 - Response contains cart ID" time="0.829" classname="ToolshopApiTs02GetCart200RetrieveSpecificCart"/>
+    <testcase name="TS-02.3 - Cart ID matches the requested cart" time="0.829" classname="ToolshopApiTs02GetCart200RetrieveSpecificCart"/>
+    <testcase name="TS-02.4 - Response time is less than 30000 ms" time="0.829" classname="ToolshopApiTs02GetCart200RetrieveSpecificCart"/>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-03 - DELETE Cart (204 - Delete Cart)" id="5c89f5d1-991e-4db0-87ef-c6025eb3ee28" timestamp="2026-12-09T20:14:48.540Z" tests="5" failures="0" errors="0" time="0.878">
+    <testcase name="TS-03 - Status code is 204" time="0.878" classname="ToolshopApiTs03DeleteCart204DeleteCart"/>
+    <testcase name="TS-03.1 - Response body is empty" time="0.878" classname="ToolshopApiTs03DeleteCart204DeleteCart"/>
+    <testcase name="TS-03.2 - Request method is DELETE" time="0.878" classname="ToolshopApiTs03DeleteCart204DeleteCart"/>
+    <testcase name="TS-03.3 - Request URL contains the expected Cart ID" time="0.878" classname="ToolshopApiTs03DeleteCart204DeleteCart"/>
+    <testcase name="TS-03.4 - Response time is less than 30000 ms" time="0.878" classname="ToolshopApiTs03DeleteCart204DeleteCart"/>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-04 – POST Contact (200 - Send New Contact Message)" id="f544a203-ccf4-48e1-9802-121aa8cb92c9" timestamp="2026-12-09T20:14:48.540Z" tests="8" failures="0" errors="0" time="1.114">
+    <testcase name="TS-04 - Status code is 200" time="1.114" classname="ToolshopApiTs04PostContact200SendNewContactMessage"/>
+    <testcase name="TS-04.1 - Response is JSON" time="1.114" classname="ToolshopApiTs04PostContact200SendNewContactMessage"/>
+    <testcase name="TS-04.2 - Response contains the submitted contact information" time="1.114" classname="ToolshopApiTs04PostContact200SendNewContactMessage"/>
+    <testcase name="TS-04.3 - Request method is POST" time="1.114" classname="ToolshopApiTs04PostContact200SendNewContactMessage"/>
+    <testcase name="TS-04.4 - Request contains required fields" time="1.114" classname="ToolshopApiTs04PostContact200SendNewContactMessage"/>
+    <testcase name="TS-04.5 - Email has a valid format" time="1.114" classname="ToolshopApiTs04PostContact200SendNewContactMessage"/>
+    <testcase name="TS-04.6 - Request fields are not empty" time="1.114" classname="ToolshopApiTs04PostContact200SendNewContactMessage"/>
+    <testcase name="TS-04.7 - Response time is less than 30000 ms" time="1.114" classname="ToolshopApiTs04PostContact200SendNewContactMessage"/>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-05 – POST Category (201 - Store New Category)" id="a81e5d26-9601-4892-b8e5-c2e33519c737" timestamp="2026-12-09T20:14:48.540Z" tests="9" failures="0" errors="0" time="1.176">
+    <testcase name="TS-05 - Status code is 201" time="1.176" classname="ToolshopApiTs05PostCategory201StoreNewCategory"/>
+    <testcase name="TS-05.1 - Response is JSON" time="1.176" classname="ToolshopApiTs05PostCategory201StoreNewCategory"/>
+    <testcase name="TS-05.2 - Response contains required fields" time="1.176" classname="ToolshopApiTs05PostCategory201StoreNewCategory"/>
+    <testcase name="TS-05.3 - Response contains the submitted category name" time="1.176" classname="ToolshopApiTs05PostCategory201StoreNewCategory"/>
+    <testcase name="TS-05.4 - Response contains the submitted slug" time="1.176" classname="ToolshopApiTs05PostCategory201StoreNewCategory"/>
+    <testcase name="TS-05.5 - Response contains a valid category ID" time="1.176" classname="ToolshopApiTs05PostCategory201StoreNewCategory"/>
+    <testcase name="TS-05.6 - Response contains a null parent ID" time="1.176" classname="ToolshopApiTs05PostCategory201StoreNewCategory"/>
+    <testcase name="TS-05.7 - Request method is POST" time="1.176" classname="ToolshopApiTs05PostCategory201StoreNewCategory"/>
+    <testcase name="TS-05.8 - Response time is less than 30000 ms" time="1.176" classname="ToolshopApiTs05PostCategory201StoreNewCategory"/>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-06: GET Search Categories" id="cb41b39d-b3ec-429d-a027-3f0709333a77" timestamp="2026-12-09T20:14:48.540Z" tests="10" failures="0" errors="0" time="2.129">
+    <testcase name="TS-06 - Status code is 200" time="2.129" classname="ToolshopApiTs06GetSearchCategories"/>
+    <testcase name="TS-06.1 - Response is JSON" time="2.129" classname="ToolshopApiTs06GetSearchCategories"/>
+    <testcase name="TS-06.2 - Response is an array" time="2.129" classname="ToolshopApiTs06GetSearchCategories"/>
+    <testcase name="TS-06.3 - Response contains the searched category" time="2.129" classname="ToolshopApiTs06GetSearchCategories"/>
+    <testcase name="TS-06.4 - Response contains a valid category ID" time="2.129" classname="ToolshopApiTs06GetSearchCategories"/>
+    <testcase name="TS-06.5 - Response contains the expected category name" time="2.129" classname="ToolshopApiTs06GetSearchCategories"/>
+    <testcase name="TS-06.6 - Response contains a valid category slug" time="2.129" classname="ToolshopApiTs06GetSearchCategories"/>
+    <testcase name="TS-06.7 - Response contains the parent ID field" time="2.129" classname="ToolshopApiTs06GetSearchCategories"/>
+    <testcase name="TS-06.8 - Request method is GET" time="2.129" classname="ToolshopApiTs06GetSearchCategories"/>
+    <testcase name="TS-06.9 - Response time is less than 30000 ms" time="2.129" classname="ToolshopApiTs06GetSearchCategories"/>
+  </testsuite>
+  <testsuite name="Toolshop API / TS-07: GET Retrieve Category Tree" id="15084988-17ff-4d10-82b7-a268a86405f5" timestamp="2026-12-09T20:14:48.540Z" tests="10" failures="0" errors="0" time="1.103">
+    <testcase name="TS-07 - Status code is 200" time="1.103" classname="ToolshopApiTs07GetRetrieveCategoryTree"/>
+    <testcase name="TS-07.1 - Response is JSON" time="1.103" classname="ToolshopApiTs07GetRetrieveCategoryTree"/>
+    <testcase name="TS-07.2 - Response is an object" time="1.103" classname="ToolshopApiTs07GetRetrieveCategoryTree"/>
+    <testcase name="TS-07.3 - Response contains required fields" time="1.103" classname="ToolshopApiTs07GetRetrieveCategoryTree"/>
+    <testcase name="TS-07.4 - Response contains the requested category ID" time="1.103" classname="ToolshopApiTs07GetRetrieveCategoryTree"/>
+    <testcase name="TS-07.5 - Response contains the expected category name" time="1.103" classname="ToolshopApiTs07GetRetrieveCategoryTree"/>
+    <testcase name="TS-07.6 - Response contains a valid category slug" time="1.103" classname="ToolshopApiTs07GetRetrieveCategoryTree"/>
+    <testcase name="TS-07.7 - Response contains subcategories as an array" time="1.103" classname="ToolshopApiTs07GetRetrieveCategoryTree"/>
+    <testcase name="TS-07.8 - Request method is GET" time="1.103" classname="ToolshopApiTs07GetRetrieveCategoryTree"/>
+    <testcase name="TS-07.9 - Response time is less than 30000 ms" time="1.103" classname="ToolshopApiTs07GetRetrieveCategoryTree"/>
+  </testsuite>
+</testsuites>

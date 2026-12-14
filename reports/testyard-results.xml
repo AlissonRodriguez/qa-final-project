@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="QA Automation API Tests" tests="8" time="2.391">
+  <testsuite name="TestYard API / TY-01 - POST Echo" id="2f6d8d1b-4ab0-42d5-a171-0a0d92924290" timestamp="2026-12-09T20:14:15.323Z" tests="5" failures="0" errors="0" time="0.669">
+    <testcase name="TY-01 - Status code is 200" time="0.669" classname="TestYardApiTy01PostEcho"/>
+    <testcase name="TY-01.1 - Response is JSON" time="0.669" classname="TestYardApiTy01PostEcho"/>
+    <testcase name="TY-01.2 - Response indicates success" time="0.669" classname="TestYardApiTy01PostEcho"/>
+    <testcase name="TY-01.3 - Request method is POST" time="0.669" classname="TestYardApiTy01PostEcho"/>
+    <testcase name="TY-01.4 - Response contains the expected body" time="0.669" classname="TestYardApiTy01PostEcho"/>
+  </testsuite>
+  <testsuite name="TestYard API / TY-02 - PUT Echo" id="ad0d95a6-5795-4f88-9220-1fab9ce89e94" timestamp="2026-12-09T20:14:15.323Z" tests="6" failures="0" errors="0" time="0.307">
+    <testcase name="TY-02 - Status code is 200" time="0.307" classname="TestYardApiTy02PutEcho"/>
+    <testcase name="TY-02.1 - Response is JSON" time="0.307" classname="TestYardApiTy02PutEcho"/>
+    <testcase name="TY-02.2 - Response indicates success" time="0.307" classname="TestYardApiTy02PutEcho"/>
+    <testcase name="TY-02.3 - Request method is PUT" time="0.307" classname="TestYardApiTy02PutEcho"/>
+    <testcase name="TY-02.4 - Response contains the expected body" time="0.307" classname="TestYardApiTy02PutEcho"/>
+    <testcase name="TY-02.5 - Request contains the correct sandbox ID" time="0.307" classname="TestYardApiTy02PutEcho"/>
+  </testsuite>
+  <testsuite name="TestYard API / TY-03 - DELETE Echo" id="d0ad1103-7994-4b30-8312-3b61360a1548" timestamp="2026-12-09T20:14:15.323Z" tests="9" failures="0" errors="0" time="0.474">
+    <testcase name="TY-03 - Status code is 200" time="0.474" classname="TestYardApiTy03DeleteEcho"/>
+    <testcase name="TY-03.1 - Response is JSON" time="0.474" classname="TestYardApiTy03DeleteEcho"/>
+    <testcase name="TY-03.2 - Response indicates success" time="0.474" classname="TestYardApiTy03DeleteEcho"/>
+    <testcase name="TY-03.3 - Request method is DELETE" time="0.474" classname="TestYardApiTy03DeleteEcho"/>
+    <testcase name="TY-03.4 - Response contains the expected body" time="0.474" classname="TestYardApiTy03DeleteEcho"/>
+    <testcase name="TY-03.5 - Response contains the correct HTTP method" time="0.474" classname="TestYardApiTy03DeleteEcho"/>
+    <testcase name="TY-03.6 - Response contains the correct sandbox ID" time="0.474" classname="TestYardApiTy03DeleteEcho"/>
+    <testcase name="TY-03.7 - Response contains an empty query object" time="0.474" classname="TestYardApiTy03DeleteEcho"/>
+    <testcase name="TY-03.8 - Response time is less than 30000 ms" time="0.474" classname="TestYardApiTy03DeleteEcho"/>
+  </testsuite>
+  <testsuite name="TestYard API / TY-04 - GET Files (404 - File Not Found)" id="bcfff8f7-2656-48d4-9b26-1c3943b0dea2" timestamp="2026-12-09T20:14:15.323Z" tests="8" failures="0" errors="0" time="0.194">
+    <testcase name="TY-04 - Status code is 404" time="0.194" classname="TestYardApiTy04GetFiles404FileNotFound"/>
+    <testcase name="TY-04.1 - Response is JSON" time="0.194" classname="TestYardApiTy04GetFiles404FileNotFound"/>
+    <testcase name="TY-04.2 - Response indicates failure" time="0.194" classname="TestYardApiTy04GetFiles404FileNotFound"/>
+    <testcase name="TY-04.3 - Response contains the expected error message" time="0.194" classname="TestYardApiTy04GetFiles404FileNotFound"/>
+    <testcase name="TY-04.4 - Request method is GET" time="0.194" classname="TestYardApiTy04GetFiles404FileNotFound"/>
+    <testcase name="TY-04.5 - Request uses the correct endpoint" time="0.194" classname="TestYardApiTy04GetFiles404FileNotFound"/>
+    <testcase name="TY-04.6 - Response contains the correct sandbox ID" time="0.194" classname="TestYardApiTy04GetFiles404FileNotFound"/>
+    <testcase name="TY-04.7 - Response time is less than 30000 ms" time="0.194" classname="TestYardApiTy04GetFiles404FileNotFound"/>
+  </testsuite>
+  <testsuite name="TestYard API / TY-05 - GET Users (200 - List Users)" id="471d2596-95d3-48b3-86a0-afe1fd2ed71a" timestamp="2026-12-09T20:14:15.323Z" tests="9" failures="0" errors="0" time="0.223">
+    <testcase name="TY-05 - Status code is 200" time="0.223" classname="TestYardApiTy05GetUsers200ListUsers"/>
+    <testcase name="TY-05.1 - Response is JSON" time="0.223" classname="TestYardApiTy05GetUsers200ListUsers"/>
+    <testcase name="TY-05.2 - Response indicates success" time="0.223" classname="TestYardApiTy05GetUsers200ListUsers"/>
+    <testcase name="TY-05.3 - Response contains pagination information" time="0.223" classname="TestYardApiTy05GetUsers200ListUsers"/>
+    <testcase name="TY-05.4 - Response contains a list of users" time="0.223" classname="TestYardApiTy05GetUsers200ListUsers"/>
+    <testcase name="TY-05.5 - Users contain the required fields" time="0.223" classname="TestYardApiTy05GetUsers200ListUsers"/>
+    <testcase name="TY-05.6 - First user contains the expected information" time="0.223" classname="TestYardApiTy05GetUsers200ListUsers"/>
+    <testcase name="TY-05.7 - Response contains the correct sandbox ID" time="0.223" classname="TestYardApiTy05GetUsers200ListUsers"/>
+    <testcase name="TY-05.8 - Response time is less than 30000 ms" time="0.223" classname="TestYardApiTy05GetUsers200ListUsers"/>
+  </testsuite>
+  <testsuite name="TestYard API / TY-06 - POST Users (201 - Create User)" id="20d4d3b2-465f-49f8-b2f8-e1a0013ca494" timestamp="2026-12-09T20:14:15.323Z" tests="10" failures="0" errors="0" time="0.162">
+    <testcase name="TY-06 - Status code is 201" time="0.162" classname="TestYardApiTy06PostUsers201CreateUser"/>
+    <testcase name="TY-06.1 - Response is JSON" time="0.162" classname="TestYardApiTy06PostUsers201CreateUser"/>
+    <testcase name="TY-06.2 - Response indicates success" time="0.162" classname="TestYardApiTy06PostUsers201CreateUser"/>
+    <testcase name="TY-06.3 - Response contains the created user" time="0.162" classname="TestYardApiTy06PostUsers201CreateUser"/>
+    <testcase name="TY-06.4 - Created user contains the expected information" time="0.162" classname="TestYardApiTy06PostUsers201CreateUser"/>
+    <testcase name="TY-06.5 - Response data matches the request body" time="0.162" classname="TestYardApiTy06PostUsers201CreateUser"/>
+    <testcase name="TY-06.6 - Created user has a valid ID" time="0.162" classname="TestYardApiTy06PostUsers201CreateUser"/>
+    <testcase name="TY-06.7 - Created user has a valid creation date" time="0.162" classname="TestYardApiTy06PostUsers201CreateUser"/>
+    <testcase name="TY-06.8 - Response contains the correct sandbox ID" time="0.162" classname="TestYardApiTy06PostUsers201CreateUser"/>
+    <testcase name="TY-06.9 - Response time is less than 30000 ms" time="0.162" classname="TestYardApiTy06PostUsers201CreateUser"/>
+  </testsuite>
+  <testsuite name="TestYard API / TY-07 - PUT Users (200 - Update User)" id="31ce3751-71ee-4ac1-b90b-0cc71897ce0f" timestamp="2026-12-09T20:14:15.323Z" tests="10" failures="0" errors="0" time="0.187">
+    <testcase name="TY-07 - Status code is 200" time="0.187" classname="TestYardApiTy07PutUsers200UpdateUser"/>
+    <testcase name="TY-07.1 - Response is JSON" time="0.187" classname="TestYardApiTy07PutUsers200UpdateUser"/>
+    <testcase name="TY-07.2 - Response indicates success" time="0.187" classname="TestYardApiTy07PutUsers200UpdateUser"/>
+    <testcase name="TY-07.3 - Response contains the updated user" time="0.187" classname="TestYardApiTy07PutUsers200UpdateUser"/>
+    <testcase name="TY-07.4 - Updated user contains the expected information" time="0.187" classname="TestYardApiTy07PutUsers200UpdateUser"/>
+    <testcase name="TY-07.5 - Response data matches the request body" time="0.187" classname="TestYardApiTy07PutUsers200UpdateUser"/>
+    <testcase name="TY-07.6 - User contains valid creation and update dates" time="0.187" classname="TestYardApiTy07PutUsers200UpdateUser"/>
+    <testcase name="TY-07.7 - Request uses the correct HTTP method and endpoint" time="0.187" classname="TestYardApiTy07PutUsers200UpdateUser"/>
+    <testcase name="TY-07.8 - Response contains the correct sandbox ID" time="0.187" classname="TestYardApiTy07PutUsers200UpdateUser"/>
+    <testcase name="TY-07.9 - Response time is less than 30000 ms" time="0.187" classname="TestYardApiTy07PutUsers200UpdateUser"/>
+  </testsuite>
+  <testsuite name="TestYard API / TY-08 - GET Products (200 - List Products)" id="a9899ae6-610b-4ba1-a1db-008191a8bb04" timestamp="2026-12-09T20:14:15.323Z" tests="11" failures="0" errors="0" time="0.175">
+    <testcase name="TY-08 - Status code is 200" time="0.175" classname="TestYardApiTy08GetProducts200ListProducts"/>
+    <testcase name="TY-08.1 - Response is JSON" time="0.175" classname="TestYardApiTy08GetProducts200ListProducts"/>
+    <testcase name="TY-08.2 - Response indicates success" time="0.175" classname="TestYardApiTy08GetProducts200ListProducts"/>
+    <testcase name="TY-08.3 - Response contains pagination information" time="0.175" classname="TestYardApiTy08GetProducts200ListProducts"/>
+    <testcase name="TY-08.4 - Response contains a list of products" time="0.175" classname="TestYardApiTy08GetProducts200ListProducts"/>
+    <testcase name="TY-08.5 - Products contain the required fields" time="0.175" classname="TestYardApiTy08GetProducts200ListProducts"/>
+    <testcase name="TY-08.6 - Products contain valid data types" time="0.175" classname="TestYardApiTy08GetProducts200ListProducts"/>
+    <testcase name="TY-08.7 - Products contain valid prices, ratings and stock" time="0.175" classname="TestYardApiTy08GetProducts200ListProducts"/>
+    <testcase name="TY-08.8 - First product contains the expected information" time="0.175" classname="TestYardApiTy08GetProducts200ListProducts"/>
+    <testcase name="TY-08.9 - Response contains the correct sandbox ID" time="0.175" classname="TestYardApiTy08GetProducts200ListProducts"/>
+    <testcase name="TY-08.10 - Response time is less than 30000 ms" time="0.175" classname="TestYardApiTy08GetProducts200ListProducts"/>
+  </testsuite>
+</testsuites>
