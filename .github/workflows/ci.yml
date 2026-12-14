@@ -8,57 +8,71 @@ on:
 
 jobs:
   automation-tests:
-    timeout-minutes: 60
     runs-on: ubuntu-latest
+    timeout-minutes: 60
 
     steps:
+      # 1. Descargar el repositorio
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      # 2. Instalar Node.js
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
 
+      # 3. Instalar dependencias
       - name: Install dependencies
         run: npm ci
 
+      # 4. Instalar navegador Chromium
       - name: Install Playwright browsers
         run: npx playwright install --with-deps chromium
 
+      # 5. Crear carpeta de reportes
       - name: Create reports folder
         run: mkdir -p reports
 
-      - name: Run Newman - TestYard
+      # 6. Ejecutar Newman - TestYard
+      - name: Run Newman TestYard API Tests
         if: ${{ !cancelled() }}
+        env:
+          TESTYARD_SANDBOX_ID: ${{ vars.TESTYARD_SANDBOX_ID }}
         run: |
           npx newman run \
             postman/collections/api-tests.postman_collection.json \
-            -e postman/environments/TestYard.postman_environment.json \
+            --environment postman/environments/TestYard.postman_environment.json \
             --folder "TestYard API" \
-            --env-var "sandbox_id=${{ vars.TESTYARD_SANDBOX_ID }}" \
+            --env-var "sandbox_id=$TESTYARD_SANDBOX_ID" \
             --reporters cli,junit \
             --reporter-junit-export reports/newman-testyard.xml
 
-      - name: Run Newman - Toolshop
+      # 7. Ejecutar Newman - Toolshop
+      - name: Run Newman Toolshop API Tests
         if: ${{ !cancelled() }}
         run: |
           npx newman run \
             postman/collections/api-tests.postman_collection.json \
-            -e postman/environments/Toolshop.postman_environment.json \
+            --environment postman/environments/Toolshop.postman_environment.json \
             --folder "Toolshop API" \
             --reporters cli,junit \
             --reporter-junit-export reports/newman-toolshop.xml
 
+      # 8. Ejecutar Playwright API Testing
       - name: Run Playwright API Tests
         if: ${{ !cancelled() }}
-        run: npx playwright test tests/api
+        env:
+          PLAYWRIGHT_JUNIT_OUTPUT_FILE: reports/playwright-api-results.xml
+        run: npx playwright test tests/api --reporter=list,junit
 
+      # 9. Ejecutar Playwright UI Testing
       - name: Run Playwright UI Tests
         if: ${{ !cancelled() }}
         run: npx playwright test tests/ui
 
+      # 10. Publicar reportes y evidencias
       - name: Upload test reports
         if: always()
         uses: actions/upload-artifact@v4
